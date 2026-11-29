@@ -1,9 +1,9 @@
 # AI News Radar 日报
 
-- 生成时间：2026-11-28T21:14:00.105965Z
-- 24小时AI信号：949 条
+- 生成时间：2026-11-29T02:32:48.035156Z
+- 24小时AI信号：846 条
 - 源健康：12/14
-- 原始抓取：7401 条
+- 原始抓取：7404 条
 
 ## 今日重点
 
@@ -11,115 +11,115 @@
 ### 模型发布与能力更新
 
 1. [MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件](https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s)
-   - 时间：8小时前
+   - 时间：昨天 20:52
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
-2. [用Claude证明黎曼猜想的90后数学家，收到了致命威胁](https://www.36kr.com/p/4088895506971012)
-   - 时间：1分钟前
+2. [Claude Code 团队是如何做代码审查的](https://juejin.cn/post/7712880724412137513)
+   - 时间：今天 10:36
+   - 来源：NewsNow
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+3. [Simon Willison：代码生成的 AI 插图比专用图像模型更实用](https://thysrael.github.io/Horizon/2026/11/29/summary-zh.html#item-4)
+   - 时间：2小时前
+   - 来源：Horizon
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+4. [我让 Gemini 管理我的 Google 日历，但我不会把所有事情都交给它](https://www.androidpolice.com/gemini-manage-my-google-calendar)
+   - 时间：4小时前
+   - 来源：TechURLs
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+5. [用Claude证明黎曼猜想的90后数学家，收到了致命威胁](https://www.36kr.com/p/4088895506971012)
+   - 时间：5小时前
    - 来源：TopHub
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-3. [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations)
-   - 时间：1分钟前
-   - 来源：TopHub
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-4. [Claude开发搜打撤游戏](https://search.bilibili.com/all?keyword=Claude%E5%BC%80%E5%8F%91%E6%90%9C%E6%89%93%E6%92%A4%E6%B8%B8%E6%88%8F)
-   - 时间：8分钟前
-   - 来源：TrendRadar
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-5. [Gemini删除黑五优惠预告](https://search.bilibili.com/all?keyword=Gemini%E5%88%A0%E9%99%A4%E9%BB%91%E4%BA%94%E4%BC%98%E6%83%A0%E9%A2%84%E5%91%8A)
-   - 时间：8分钟前
-   - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
 
 ### 产品与开发者工具
 
-6. [美国多个学区禁用谷歌 AI 功能，并考虑彻底弃用谷歌产品](https://www.ithome.com/1/033/977.htm)
-   - 时间：今天 05:25
+6. [微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端](https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA)
+   - 时间：今天 16:00
+   - 来源：OPML RSS
+   - 评分：7.9/10 · matched_tracked_ai_keyword
+7. [Datadog 将生产环境实验能力引入 AI 智能体可观测性](https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7)
+   - 时间：今天 18:00
+   - 来源：OPML RSS
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+8. [美股收盘：AI交易强势反弹 纳指涨超2% Anthropic涨近11%](https://www.cls.cn/detail/2547125)
+   - 时间：今天 10:36
    - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
-7. [Anthropic联创发文警告：奇点已经开始，未来人类最高成是「机器诠释学」](https://wallstreetcn.com/articles/3786890)
-   - 时间：今天 05:25
+9. [【早报】苏州光通信产业基地二期启动，总投资150亿元；OpenAI起诉苹果窃密](https://www.cls.cn/detail/2547321)
+   - 时间：今天 10:36
    - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
-8. [美股三大指数收涨，纳指涨超 2%，Anthropic 涨近 11%，如何解读这波行情？大家觉得能撑多久？](https://www.zhihu.com/question/2109781679367610515)
-   - 时间：1分钟前
-   - 来源：TopHub
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-9. [Anthropic 报告：推动 AI 落地的领导者可能让员工感到被监控](https://www.techradar.com/pro/the-underlying-approach-was-to-shift-peoples-jobs-toward-the-tasks-that-ai-cant-yet-accomplish-anthropic-says-leaders-pushing-ai-can-make-workers-feel-watched)
-   - 时间：1分钟前
-   - 来源：TopHub
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-10. [从0实现C++ AI大模型接入SDK（七）：Ollama本地模型部署、NDJSON流式响应与LLMManager模型管理](https://blog.csdn.net/Face_FeaR/article/details/171467931)
-   - 时间：1分钟前
-   - 来源：TopHub
+10. [Anthropic联创发文警告：奇点已经开始，未来人类最高成是「机器诠释学」](https://wallstreetcn.com/articles/3786890)
+   - 时间：今天 10:36
+   - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
 
 ### 论文研究与评测
 
-11. [《黑神话：悟空》制作人冯骥 8000 字长文谈「后 AI 时代」：当文娱市场只剩两种形态，人的价值该如何被重新定义](https://m.thepaper.cn/newsDetail_forward_34584616)
+11. [如何评价美国一名 16 岁高中生使用 GPT-Astra6.2 推翻三位专业数学研究者提出的猜想？](https://www.zhihu.com/question/2109329591844206226)
    - 时间：1分钟前
    - 来源：TopHub
    - 评分：7.8/10 · matched_tracked_ai_keyword
-12. [Claude暗中破坏AI研究？开发者怒了](https://www.36kr.com/p/4088741898058371)
-   - 时间：7小时前
+12. [AI 检测成大学生毕业路上最大拦路虎：超百所高校将其纳入论文审核，检测收费加重学生负担](https://news.mydrivers.com/1/1169/1169363.htm)
+   - 时间：1分钟前
    - 来源：TopHub
    - 评分：7.8/10 · matched_tracked_ai_keyword
-13. [【人工智能驱动的电催化研究-13】电催化数据类型与四主线的数据地图](https://blog.csdn.net/2402_84593233/article/details/171535196)
-   - 时间：7小时前
-   - 来源：TopHub
+13. [Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰](https://www.ithome.com/1/034/067.htm)
+   - 时间：8分钟前
+   - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
-14. [研究人员正在探索利用人工智能和智能传感器，以快速、经济的方式提升食品安全水平](https://phys.org/news/2026-11-explore-ai-smart-sensors-food.html)
-   - 时间：昨天 12:31
-   - 来源：Buzzing
+14. [任务框架会改变 Claude Code 的行为吗？一项初步研究](https://thysrael.github.io/Horizon/2026/11/29/summary-zh.html#item-3)
+   - 时间：2小时前
+   - 来源：Horizon
    - 评分：7.8/10 · matched_tracked_ai_keyword
-15. [谷歌的DeepCrossAttention在模型质量相当的情况下，训练速度最高可达3倍](https://research.google/blog/supercharging-transformer-residual-connections)
-   - 时间：昨天 10:23
-   - 来源：Buzzing
-   - 评分：6.5/10 · matched_tracked_internet_keyword
+15. [GGUF LLM Models with Hidden Malware on Hugging ... | Malspark 标签: #LLM security, #supply chain, #GGUF, #Hugging Face, #malicious models 任务框架会改变 Claude Code 的行为吗？一项初步研究](https://thysrael.github.io/Horizon/2026/11/29/summary-zh.html#item-7)
+   - 时间：2小时前
+   - 来源：Horizon
+   - 评分：7.8/10 · matched_tracked_ai_keyword
 
 ### 产业、算力与机器人
 
-16. [App+1｜Yab：开源、AI 友好的双内核浏览器，给舍不得 Arc 的你](https://sspai.com/post/119310)
+16. [国际特稿：日本AI机器人要“选边站”还是“靠边站”？](https://www.zaochenbao.com/news/politics/202611/2986383.html)
+   - 时间：今天 10:36
+   - 来源：TrendRadar
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+17. [秒杀洁婷透气夜用安心裤25条 原价¥29.9 券后¥29.9](https://tophub.today/link?domain=taobao.com&url=https%3A%2F%2Fremai.today%2Flink%2F1%2FrjJBGjyfOtVeOwbg5gt6y7TqtZ-MPGaznpUr4xaZ4QTRB)
    - 时间：1分钟前
    - 来源：TopHub
    - 评分：7.8/10 · matched_tracked_ai_keyword
-17. [开源鸿蒙加快行业商用，提出设备即 AI 方向](https://www.itbear.com.cn/html/2026-11/1602085.html)
+18. [中电信人工智能公司ofr求助](https://bbs.byr.cn/article/Job/2245224)
    - 时间：1分钟前
    - 来源：TopHub
    - 评分：7.8/10 · matched_tracked_ai_keyword
-18. [The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)](https://www.techmeme.com/261128/p7)
-   - 时间：4小时前
-   - 来源：TechURLs
+19. [美国 AI 巨头争抢熟练建筑工，有电气公司一天被挖走 42 人](https://www.ithome.com/1/034/038.htm)
+   - 时间：8分钟前
+   - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
-19. [怎么看 DeepSeek 将多个核心算子优化至华为昇腾 950 的硬件极限，这对国产算力意味着什么？](https://www.zhihu.com/question/2110027159284863346)
-   - 时间：7小时前
-   - 来源：TopHub
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-20. [马斯克公开认输 AI 模型之争，向员工承认「落后于对手」，警告浪费 GPU 者将被开除](https://www.cyzone.cn/article/855389.html)
-   - 时间：7小时前
+20. [App+1｜Yab：开源、AI 友好的双内核浏览器，给舍不得 Arc 的你](https://sspai.com/post/119310)
+   - 时间：5小时前
    - 来源：TopHub
    - 评分：7.8/10 · matched_tracked_ai_keyword
 
 ### 实践技巧与观点
 
-21. [AI 训练数据市场内部 — Gabe Greenberg，G2i](https://www.youtube.com/@LatentSpacePod)
-   - 时间：昨天 06:19
-   - 来源：Follow Builders
-   - 评分：8.5/10 · matched_tracked_ai_keyword
-22. [《黑神话：悟空》制作人冯骥：AI 正在改写一条数百年未变的硬边界，智力首次脱离肉身变资本要素](https://www.ithome.com/1/033/986.htm)
-   - 时间：今天 05:25
+21. [澳媒：中国工业规模助力物理AI发展](https://ckxxapp.ckxx.net/pages/2026/11/28/15c49e328cb543bc830c3fdf7df9cad1.html)
+   - 时间：今天 10:36
    - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
-23. [澳媒：中国工业规模助力物理AI发展](https://ckxxapp.ckxx.net/pages/2026/11/28/15c49e328cb543bc830c3fdf7df9cad1.html)
-   - 时间：今天 05:25
+22. [40%！美国家庭股票敞口创历史新高，AI暴跌之际仍在疯狂买入](https://view.inews.qq.com/a/20261128A0CBHH00)
+   - 时间：今天 10:36
    - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
-24. [40%！美国家庭股票敞口创历史新高，AI暴跌之际仍在疯狂买入](https://view.inews.qq.com/a/20261128A0CBHH00)
-   - 时间：今天 05:25
+23. [游科创始人冯骥8000字长文谈AI冲击：未来文娱行业或只剩下两种形态](https://www.cls.cn/detail/2547234)
+   - 时间：今天 10:36
    - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
-25. [职业生涯最大清仓之一后，高盛对冲基金主管警告：AI最赚钱的时代或已结束！](https://wallstreetcn.com/articles/3786895)
-   - 时间：今天 05:25
+24. [职业生涯最大清仓之一后，高盛对冲基金主管警告：AI最赚钱的时代或已结束！](https://wallstreetcn.com/articles/3786895)
+   - 时间：今天 10:36
+   - 来源：TrendRadar
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+25. [“智力第一次脱离肉身，从劳动要素变成资本要素”！冯骥8000字长文追问：AI创造的财富究竟该归谁？](https://wallstreetcn.com/articles/3786902)
+   - 时间：今天 10:36
    - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
 
@@ -127,14 +127,14 @@
 
 | 来源 | AI/全量 | 命中率 | 建议 |
 | --- | ---: | ---: | --- |
-| TopHub | 500/1945 | 25.7% | 高信号源，建议保留 |
-| Buzzing | 209/488 | 42.8% | 高信号源，建议保留 |
-| TechURLs | 80/232 | 34.5% | 高信号源，建议保留 |
-| Zeli | 56/57 | 98.2% | 高信号源，建议保留 |
-| NewsNow | 19/79 | 24.1% | 高信号源，建议保留 |
-| OPML RSS | 3/7 | 42.9% | 高信号源，建议保留 |
+| TopHub | 473/1803 | 26.2% | 高信号源，建议保留 |
+| Buzzing | 119/285 | 41.8% | 高信号源，建议保留 |
+| TechURLs | 83/229 | 36.2% | 高信号源，建议保留 |
+| Zeli | 65/66 | 98.5% | 高信号源，建议保留 |
+| NewsNow | 20/82 | 24.4% | 高信号源，建议保留 |
+| OPML RSS | 5/11 | 45.5% | 高信号源，建议保留 |
 | AI HOT | 1/1 | 100.0% | 高信号源，建议保留 |
-| Follow Builders | 1/10 | 10.0% | 有少量有效信号，继续观察 |
+| AI Breakfast | 0/0 | 0.0% | 24小时没有新内容 |
 
 ## 维护提示
 
