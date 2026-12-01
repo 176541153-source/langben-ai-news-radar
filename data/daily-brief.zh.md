@@ -1,142 +1,142 @@
 # AI News Radar 日报
 
-- 生成时间：2026-11-30T23:36:38.332313Z
-- 24小时AI信号：838 条
-- 源健康：11/14
-- 原始抓取：7376 条
+- 生成时间：2026-12-01T12:07:14.917273Z
+- 24小时AI信号：955 条
+- 源健康：12/14
+- 原始抓取：7443 条
 
 ## 今日重点
 
 
 ### 模型发布与能力更新
 
-1. [Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）](https://aihot.news/items/t3z2660xynyi9i8muqb28juns)
-   - 时间：11小时前
-   - 来源：AI HOT
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-2. [火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配](https://www.aibase.com/news/32611)
-   - 时间：昨天 18:29
+1. [咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选](https://www.aibase.com/news/32636)
+   - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-3. [Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设](https://www.aibase.com/news/32607)
-   - 时间：昨天 18:29
+2. [快看Livo团队发布仿生心智推理模型MindMem及基准MemReal-Bench](https://www.aibase.com/news/32633)
+   - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-4. [DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter](https://www.aibase.com/news/32606)
-   - 时间：昨天 18:29
+3. [火山引擎发布豆包语音合成模型Seed TTS3.0:原生80+情感标签、1000+官方音色](https://www.aibase.com/news/32631)
+   - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-5. [中国农科院联合百图生科发布“智远蔬菜大模型”](https://www.aibase.com/news/32605)
-   - 时间：昨天 18:29
+4. [Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则](https://www.aibase.com/news/32629)
+   - 时间：28分钟前
+   - 来源：AIbase
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+5. [ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里](https://www.aibase.com/news/32622)
+   - 时间：2小时前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
 
 ### 产品与开发者工具
 
-6. [继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限](https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2)
-   - 时间：51分钟前
-   - 来源：AI HOT
+6. [苹果指控OpenAI窃取至少481项商业机密，涉及两名前员工](https://www.aibase.com/news/32634)
+   - 时间：1分钟前
+   - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-7. [Cursor 桌面端更名为 Grok Build，品牌统一但保留 Cursor 标志](https://aihot.news/items/m8c24apq027wraj5ahmyt15v7)
-   - 时间：5小时前
-   - 来源：AI HOT
+7. [阶跃星辰 Step 5 发布：智能指数 29 分跳至 40 分，API 成本直降 36%](https://www.aibase.com/news/32630)
+   - 时间：1分钟前
+   - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-8. [GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档](https://aihot.news/items/a2cu897elot1wbp3w267u0hgz)
-   - 时间：6小时前
-   - 来源：AI HOT
+8. [B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成](https://www.aibase.com/news/32628)
+   - 时间：55分钟前
+   - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-9. [Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程](https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp)
-   - 时间：6小时前
-   - 来源：AI HOT
+9. [马斯克再挥刀：Cursor 品牌被砍，正式改名 Grok Build](https://www.aibase.com/news/32627)
+   - 时间：1小时前
+   - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-10. [Philipp Schmid 解析 Agent Swarm 的四个核心组件与 /swarm 实践用法](https://aihot.news/items/ig40do47hlh31oipt4ok5z5ei)
-   - 时间：7小时前
-   - 来源：AI HOT
+10. [OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月](https://www.aibase.com/news/32625)
+   - 时间：1小时前
+   - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
 
 ### 论文研究与评测
 
-11. [月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止](https://www.aibase.com/news/32612)
-   - 时间：昨天 18:29
+11. [智能指数升至40分，评测Token反降38%:阶跃旗舰模型Step5正式发布](https://www.aibase.com/news/32624)
+   - 时间：1小时前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-12. [Anthropic 发布格密码学研究论文](https://www.yicai.com/news/103461045.html)
-   - 时间：1分钟前
-   - 来源：TopHub
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-13. [Anthropic 发布格密码理论论文，称尚未对现实安全系统构成威胁](https://www.ithome.com/1/034/768.htm)
-   - 时间：9分钟前
+12. [4年的chatgpt。我清楚地记得我在哪里以及我穿什么。 “低调研究预览”我的屁股 https://t.co/VxGw0wV8gc](https://x.com/swyx/status/2127626224759714115)
+   - 时间：7小时前
+   - 来源：Follow Builders
+   - 评分：8.5/10 · matched_tracked_ai_keyword
+13. [大学应有的模样｜AI时代，理工科会“专业消亡”吗？](https://www.thepaper.cn/newsDetail_forward_34589549)
+   - 时间：今天 20:07
    - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
-14. [放松点，人类可能没有破解加密。但它可能构成后量子威胁](https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research)
-   - 时间：5小时前
-   - 来源：OPML RSS
+14. [新闻蒸馏器｜两巨头同日提出给AI“踩刹车”：Anthropic推迟训练，OpenAI主张设限](https://www.thepaper.cn/newsDetail_forward_34597691)
+   - 时间：今天 20:07
+   - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
-15. [Anthropic 的密码分析结果：论文标题泄露](https://news.ycombinator.com/item?id=50701252)
-   - 时间：7小时前
-   - 来源：NewsNow
+15. [解读｜从“黎曼猜想被证明”到密码安全的现实风险，AI距离“终极解密”还有多远](https://www.thepaper.cn/newsDetail_forward_34593285)
+   - 时间：今天 20:07
+   - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
 
 ### 产业、算力与机器人
 
-16. [阿里云宣布虚拟数字人停止新购，将于2027年11月底全面下线](https://www.aibase.com/news/32609)
-   - 时间：昨天 18:29
+16. [迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定](https://www.aibase.com/news/32641)
+   - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-17. [台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片](https://www.aibase.com/news/32608)
-   - 时间：昨天 18:29
+17. [智元机器人完成新一轮融资，国家人工智能大基金等入股](https://www.aibase.com/news/32640)
+   - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-18. [亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务](https://www.aibase.com/news/32604)
-   - 时间：昨天 18:29
+18. [百度开源文心 Unlimited SVG：照片一键转可编辑矢量图](https://www.aibase.com/news/32638)
+   - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-19. [特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语](https://www.aibase.com/news/32599)
-   - 时间：昨天 18:29
+19. [OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一](https://www.aibase.com/news/32637)
+   - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-20. [ChatGPT上线四周年周活达12亿，Claude Code企业渗透率升至58%](https://www.aibase.com/news/32586)
-   - 时间：昨天 09:15
+20. [印度明星 AI 编程平台 Rocket.new 年底关停：2500 万美元融资救不活](https://www.aibase.com/news/32626)
+   - 时间：1小时前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
 
 ### 实践技巧与观点
 
-21. [淘宝、抖音、小红书商家可领!千问办公免费开放2000积分权益](https://www.aibase.com/news/32597)
-   - 时间：昨天 18:29
+21. [苹果砍 Siri AI 免费额度：单机日限从 320 次降至 20，降幅超 94%](https://www.aibase.com/news/32635)
+   - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-22. [韩国满分考生 AI 作弊疑案调查升级：警方查扣其生前手机开展数字取证](https://www.aibase.com/news/32594)
-   - 时间：昨天 18:29
+22. [英国首相设立 AI 内阁委员会亲任主席：警告 AI 或进入“人类零参与”阶段](https://www.aibase.com/news/32632)
+   - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-23. [用AI转录约会并生成“情报报告”后被封号，消费级AI的隐私与伦理边界再受拷问](https://www.aibase.com/news/32593)
-   - 时间：昨天 18:25
-   - 来源：AIbase
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-24. [苹果收紧 Siri AI 使用额度，免费用户单设备每日额度降至20次](https://www.aibase.com/news/32587)
-   - 时间：昨天 09:15
-   - 来源：AIbase
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-25. [AutoFA: Towards Targeted AI Improvement](https://huggingface.co/blog/nvidia/autofa)
-   - 时间：9小时前
+23. [AutoFA: Towards Targeted AI Improvement](https://huggingface.co/blog/nvidia/autofa)
+   - 时间：昨天 21:56
    - 来源：Official AI Updates
    - 评分：9.9/10 · matched_tracked_ai_keyword
+24. [Hugging Face 开源生态报告（2026 年秋季）](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
+   - 时间：今天 06:15
+   - 来源：Official AI Updates
+   - 评分：9.5/10 · matched_ai_signal
+25. [弃用 OAuth 和 GitHub 应用程序的重定向 URI 片段](https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps)
+   - 时间：今天 07:04
+   - 来源：Official AI Updates
+   - 评分：8.7/10 · matched_ai_signal
 
 ## 源质量建议
 
 | 来源 | AI/全量 | 命中率 | 建议 |
 | --- | ---: | ---: | --- |
-| TopHub | 468/1730 | 27.1% | 高信号源，建议保留 |
-| TechURLs | 118/279 | 42.3% | 高信号源，建议保留 |
-| Zeli | 78/78 | 100.0% | 高信号源，建议保留 |
-| NewsNow | 29/108 | 26.9% | 高信号源，建议保留 |
-| AIbase | 27/27 | 100.0% | 高信号源，建议保留 |
-| OPML RSS | 16/30 | 53.3% | 高信号源，建议保留 |
-| AI HOT | 10/10 | 100.0% | 高信号源，建议保留 |
-| Official AI Updates | 9/16 | 56.2% | 高信号源，建议保留 |
+| TopHub | 395/1472 | 26.8% | 高信号源，建议保留 |
+| Buzzing | 160/656 | 24.4% | 高信号源，建议保留 |
+| TechURLs | 145/310 | 46.8% | 高信号源，建议保留 |
+| Zeli | 85/85 | 100.0% | 高信号源，建议保留 |
+| NewsNow | 23/103 | 22.3% | 高信号源，建议保留 |
+| AIbase | 20/20 | 100.0% | 高信号源，建议保留 |
+| OPML RSS | 19/37 | 51.4% | 高信号源，建议保留 |
+| Follow Builders | 12/23 | 52.2% | 高信号源，建议保留 |
 
 ## 维护提示
 
-- 需要优先修复失败源：aibreakfast, iris, aihubtoday
+- 需要优先修复失败源：iris, aihubtoday
 - 低命中、高产出的聚合源建议先降权观察，不要继续盲目加源。
