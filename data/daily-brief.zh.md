@@ -1,9 +1,9 @@
 # AI News Radar 日报
 
-- 生成时间：2026-12-05T16:30:43.105895Z
-- 24小时AI信号：1172 条
+- 生成时间：2026-12-05T22:46:09.746235Z
+- 24小时AI信号：950 条
 - 源健康：12/14
-- 原始抓取：7401 条
+- 原始抓取：7351 条
 
 ## 今日重点
 
@@ -14,20 +14,20 @@
    - 时间：昨天 08:00
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
-2. [Amazon 发布 Chronos-3：用自然语言引导时间序列预测](https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp)
-   - 时间：昨天 05:43
-   - 来源：AI HOT
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-3. [Anthropic 员工讲解 Claude Code prompt hook 的配置与用法](https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk)
-   - 时间：昨天 03:04
-   - 来源：AI HOT
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-4. [如果每次新模型出现时您都要手动重写提示，请尝试使用 DSPy，您给它示例和对结果进行评分的方法，它会为您编写提示 @hammer_mt，他在 @every 上运行评估，并编写了 u...](https://x.com/danshipper/status/2128932460205388143)
-   - 时间：昨天 03:20
-   - 来源：Follow Builders
-   - 评分：8.1/10 · matched_ai_signal
-5. [Epic CEO 斯威尼盛赞谷歌 Gemini 4 Neon：自己需要反过来追赶 AI](https://www.ithome.com/1/037/535.htm)
-   - 时间：今天 00:34
+2. [伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河](https://view.inews.qq.com/a/20261205A0C5I500)
+   - 时间：今天 06:49
+   - 来源：TrendRadar
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+3. [谷歌两周抢走Claude 14%调用！200刀月卡实测，旗舰直接反超](https://view.inews.qq.com/a/20261205A0BISA00)
+   - 时间：今天 06:49
+   - 来源：TrendRadar
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+4. [【openAI新模型】GPT-6 Cyber模型介绍：功能、费用与用法](https://blog.csdn.net/2601_96207100/article/details/171819371)
+   - 时间：1分钟前
+   - 来源：TopHub
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+5. [英伟达、谷歌轮番祭出生物模型：AI制药浪潮正盛 湿实验仍是硬门槛](https://www.cls.cn/detail/2553335)
+   - 时间：13分钟前
    - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
 
@@ -37,43 +37,43 @@
    - 时间：昨天 06:50
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
-7. [纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数](https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c)
-   - 时间：昨天 02:04
-   - 来源：AI HOT
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-8. [Comfy Agent 正式登陆 ComfyUI Desktop 本地版](https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah)
-   - 时间：昨天 00:35
-   - 来源：AI HOT
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-9. [Copilot 使用指标 API 添加了用户拉取请求活动](https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports)
-   - 时间：昨天 06:38
-   - 来源：Official AI Updates
-   - 评分：9.5/10 · matched_tracked_internet_keyword
-10. [VS Code 中的 GitHub Copilot，2026 年 11 月发布](https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases)
-   - 时间：昨天 04:53
-   - 来源：Official AI Updates
-   - 评分：9.5/10 · matched_tracked_internet_keyword
-
-### 论文研究与评测
-
-11. [Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半](https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78)
-   - 时间：昨天 04:27
-   - 来源：AI HOT
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-12. [OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘](https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr)
-   - 时间：昨天 02:11
+7. [引用 OpenAI 和 Anthropic 的联合声明](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic)
+   - 时间：4小时前
    - 来源：OPML RSS
-   - 评分：8.5/10 · matched_tracked_ai_keyword
-13. [上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品](https://www.qbitai.com/2026/12/515519.html)
+   - 评分：8.3/10 · matched_tracked_ai_keyword
+8. [如果您喜欢这个，请免费注册我的时事通讯，以获得我最好的人工智能和产品指南。在此加入 110,000 多名订阅者：https://t.co/yz9xcsfrhF](https://x.com/petergyang/status/2129099347719782838)
+   - 时间：昨天 14:23
+   - 来源：Follow Builders
+   - 评分：8.1/10 · matched_tracked_ai_keyword
+9. [AI密码学恐慌全解析，专家、开发者与市场如何定性？](https://view.inews.qq.com/a/20261205A069TH00)
+   - 时间：今天 06:49
+   - 来源：TrendRadar
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+10. [蚂蚁阿福联名AI智能体脂秤](https://remai.today/link/1/wGM553RSgtDXKvaadrfoa3Ubtd-YJGeOZNHjRAqkq5vcW)
    - 时间：1分钟前
    - 来源：TopHub
    - 评分：7.8/10 · matched_tracked_ai_keyword
-14. [Make Me a Million-Bench：一个让 AI 在现实世界中创办公司的基准测试](https://andonlabs.com/evals/mmm-bench)
-   - 时间：7小时前
+
+### 论文研究与评测
+
+11. [Anthropic 和 OpenAI 证实他们的研究人员发现了“一些保护互联网的密码学的弱点”，但这些发现并不影响 NIST PQC (Anthropic)](https://www.techmeme.com/261205/p12)
+   - 时间：5小时前
+   - 来源：TechURLs
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+12. [上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品](https://www.qbitai.com/2026/12/515519.html)
+   - 时间：6小时前
+   - 来源：TopHub
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+13. [Make Me a Million-Bench：一个让 AI 在现实世界中创办公司的基准测试](https://andonlabs.com/evals/mmm-bench)
+   - 时间：昨天 17:17
    - 来源：Buzzing
    - 评分：7.8/10 · matched_tracked_ai_keyword
+14. [AI 写界面总跑偏？给它一份 Design.md 就稳了！](https://www.uisdc.com/ricoui-design)
+   - 时间：昨天 15:29
+   - 来源：TopHub
+   - 评分：7.8/10 · matched_tracked_ai_keyword
 15. [钟南山：我不认为 AI 能代替医生，脸和声音都被克隆去带货了](https://m.thepaper.cn/newsDetail_forward_34633311)
-   - 时间：9小时前
+   - 时间：昨天 15:29
    - 来源：TopHub
    - 评分：7.8/10 · matched_tracked_ai_keyword
 
@@ -83,20 +83,20 @@
    - 时间：昨天 07:11
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
-17. [SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据](https://aihot.news/items/rdickp8zooc1r408faowh23p6)
-   - 时间：昨天 06:19
-   - 来源：AI HOT
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-18. [SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH](https://aihot.news/items/rdickp8zooc1r408faowh23p6)
-   - 时间：昨天 06:19
-   - 来源：AI HOT
-   - 评分：10.0/10 · trusted_ai_source_default_keep
+17. [台AI企业将扩大在美投资](https://ckxxapp.ckxx.net/pages/2026/12/04/6e26b13543ff4145b8d40cbc7e05e6f4.html)
+   - 时间：今天 06:49
+   - 来源：TrendRadar
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+18. [美股收盘：AI交易再遭重击 英伟达领衔芯片股大跌 三大指数集体收低](https://www.cls.cn/detail/2553719)
+   - 时间：13分钟前
+   - 来源：TrendRadar
+   - 评分：7.8/10 · matched_tracked_ai_keyword
 19. [62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民](https://www.ithome.com/1/037/556.htm)
-   - 时间：今天 00:34
+   - 时间：18分钟前
    - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
 20. [业界唯一：英特尔宣布 9 倍光罩尺寸 AI 芯片封装启动生产，120×120 毫米](https://www.ithome.com/1/037/539.htm)
-   - 时间：今天 00:34
+   - 时间：18分钟前
    - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
 
@@ -114,27 +114,27 @@
    - 时间：昨天 06:59
    - 来源：Official AI Updates
    - 评分：8.7/10 · matched_ai_signal
-24. [存储库代码覆盖率视图现已推出公共预览版](https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview)
-   - 时间：昨天 02:06
-   - 来源：Official AI Updates
-   - 评分：8.7/10 · matched_ai_signal
-25. [▲ AI Gateway 上的免费代币 不是 ZDR，而是 🇺🇸 美国一家主要实验室的推论 https://t.co/nMMl4zSFDM](https://x.com/rauchg/status/2129060506384380266)
+24. [▲ AI Gateway 上的免费代币 不是 ZDR，而是 🇺🇸 美国一家主要实验室的推论 https://t.co/nMMl4zSFDM](https://x.com/rauchg/status/2129060506384380266)
    - 时间：昨天 11:49
    - 来源：Follow Builders
    - 评分：8.1/10 · matched_tracked_ai_keyword
+25. [港媒文章：东南亚或成中美AI博弈核心舞台](https://ckxxapp.ckxx.net/pages/2026/12/04/636b7b2f992b445ea87267f22bfea9e0.html)
+   - 时间：今天 06:49
+   - 来源：TrendRadar
+   - 评分：7.8/10 · matched_tracked_ai_keyword
 
 ## 源质量建议
 
 | 来源 | AI/全量 | 命中率 | 建议 |
 | --- | ---: | ---: | --- |
-| TopHub | 660/2846 | 23.2% | 高信号源，建议保留 |
-| Buzzing | 198/1007 | 19.7% | 高信号源，建议保留 |
-| TechURLs | 98/287 | 34.1% | 高信号源，建议保留 |
-| Zeli | 65/72 | 90.3% | 高信号源，建议保留 |
-| NewsNow | 41/143 | 28.7% | 高信号源，建议保留 |
-| AI HOT | 11/11 | 100.0% | 高信号源，建议保留 |
-| Follow Builders | 8/26 | 30.8% | 高信号源，建议保留 |
-| OPML RSS | 6/12 | 50.0% | 高信号源，建议保留 |
+| TopHub | 509/2572 | 19.8% | 高信号源，建议保留 |
+| Buzzing | 178/899 | 19.8% | 高信号源，建议保留 |
+| TechURLs | 78/249 | 31.3% | 高信号源，建议保留 |
+| Zeli | 63/70 | 90.0% | 高信号源，建议保留 |
+| NewsNow | 30/101 | 29.7% | 高信号源，建议保留 |
+| AI HOT | 4/4 | 100.0% | 高信号源，建议保留 |
+| OPML RSS | 4/10 | 40.0% | 高信号源，建议保留 |
+| Official AI Updates | 2/3 | 66.7% | 高信号源，建议保留 |
 
 ## 维护提示
 
