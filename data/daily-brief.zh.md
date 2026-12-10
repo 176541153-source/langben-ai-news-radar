@@ -1,142 +1,142 @@
 # AI News Radar 日报
 
-- 生成时间：2026-12-09T12:34:36.053886Z
-- 24小时AI信号：974 条
-- 源健康：12/14
-- 原始抓取：7431 条
+- 生成时间：2026-12-10T03:31:33.851152Z
+- 24小时AI信号：807 条
+- 源健康：11/14
+- 原始抓取：7435 条
 
 ## 今日重点
 
 
 ### 模型发布与能力更新
 
-1. [开发者转向中国开放模型，编程支出占比从4%飙升至34%](https://www.aibase.com/news/32803)
+1. [无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”](https://www.aibase.com/news/32818)
    - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-2. [腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模](https://www.aibase.com/news/32801)
+2. [Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace](https://www.aibase.com/news/32816)
    - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-3. [​谷歌发布 Nano Banana 3 图像模型，单图质感微逊却迈入“图层时代”，主打指哪改哪](https://www.aibase.com/news/32800)
+3. [ChatGPT 上线新干预机制阻断有害对话，恰逢枪击案诉讼文件曝光](https://www.aibase.com/news/32812)
    - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-4. [消息称余承东卸任大模型直接管理，华为盘古回归基础研发阵地](https://www.aibase.com/news/32791)
-   - 时间：1小时前
+4. [ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二](https://www.aibase.com/news/32810)
+   - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-5. [昆仑万维发布全音频一体化模型SkyAudio:74项编辑功能、400多种语言](https://www.aibase.com/news/32789)
-   - 时间：1小时前
-   - 来源：AIbase
+5. [Anthropic 推出 Claude 电子表格编辑 Beta 功能，支持 250+ 函数](https://aihot.news/items/f0cqclcxeaqzrww0s0sucjdc6)
+   - 时间：2小时前
+   - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
 
 ### 产品与开发者工具
 
-6. [谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线](https://www.aibase.com/news/32802)
+6. [Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子](https://www.aibase.com/news/32819)
    - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-7. [法典 CLI 0.175.0](https://developers.openai.com/codex/changelog)
-   - 时间：今天 08:00
-   - 来源：Official AI Updates
-   - 评分：10.0/10 · matched_tracked_ai_keyword
-8. [OpenAI 用 Codex 协助发现并追踪 Windows .NET Framework 漏洞，Microsoft 已修复](https://aihot.news/items/exxx79ket9f3us35yfxxv8k6v)
-   - 时间：今天 06:31
+7. [Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥](https://www.aibase.com/news/32813)
+   - 时间：1分钟前
+   - 来源：AIbase
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+8. [问 AI 一次有多费电？OpenAI 实测：典型请求仅相当于看 15 秒电视](https://www.aibase.com/news/32807)
+   - 时间：1分钟前
+   - 来源：AIbase
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+9. [Nvidia 延迟提交的季报将更新风险因素从 3 项增至 11 项](https://aihot.news/items/x9hp09nc4byxuytjglttq6in8)
+   - 时间：31分钟前
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
-9. [Google DeepMind 的 Nano Banana 3 上线 Krea 平台](https://aihot.news/items/er50u20aghqjdln8tb5i4j1qc)
-   - 时间：今天 06:30
-   - 来源：AI HOT
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-10. [Nano Banana 3 开始在 Google Pics 推出](https://aihot.news/items/sr8negro0jb9ce56he6n94fst)
-   - 时间：今天 05:07
+10. [卡兹克开源 Agent Cast Skill，让 Claude、GPT 和 Gemini 在原客户端里互相派活协同](https://aihot.news/items/h0vjq2ogi3wrfrya4jbqn58gp)
+   - 时间：3小时前
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
 
 ### 论文研究与评测
 
-11. [Anthropic被曝自研机器人，开出超40万美元年薪招募硬件安全研究员](https://www.aibase.com/news/32798)
+11. [连续两年登顶!ChatGPT领跑苹果2026年度榜单，AI入口之战白热化](https://www.aibase.com/news/32806)
    - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-12. [信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内](https://www.qbitai.com/2026/12/516148.html)
-   - 时间：1分钟前
-   - 来源：TopHub
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-13. [中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”](https://www.qbitai.com/2026/12/516144.html)
-   - 时间：1分钟前
-   - 来源：TopHub
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-14. [Anthropic 最新研究：AI 救不起科研？文科无用论又有了新弹药](https://www.leiphone.com/category/ai/CUocKd5DpNH82Fz7.html)
-   - 时间：1分钟前
-   - 来源：TopHub
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-15. [中国信通院 12 月“方升”大模型评测结果揭晓：Claude Fable 5.2 居首，MiniMax M4 成前十唯一国模](https://www.ithome.com/1/039/458.htm)
-   - 时间：8分钟前
+12. [MIT 研究用卫星测得 SpaceX Colossus 2 数据中心 NOx 排放](https://aihot.news/items/ck3uj76uq5xb6r9u00z666uab)
+   - 时间：8小时前
+   - 来源：AI HOT
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+13. [Anthropic被曝自研机器人，开出超40万美元年薪招募硬件安全研究员](https://www.aibase.com/news/32798)
+   - 时间：昨天 20:34
+   - 来源：AIbase
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+14. [OpenAI 发布 ChatGPT 与 Codex 单次查询水电消耗研究报告](https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife)
+   - 时间：昨天 17:00
+   - 来源：AI HOT
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+15. [著名作曲家谷建芬发起维权：经典作品被侵权，部分内容被AI化](https://www.thepaper.cn/newsDetail_forward_34662636)
+   - 时间：今天 11:45
    - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
 
 ### 产业、算力与机器人
 
-16. [算力狂飙踩刹车？SemiAnalysis 砍掉 2028 年 12.5GW 需求，OpenAI 被削 6GW](https://www.aibase.com/news/32799)
+16. [谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活](https://www.aibase.com/news/32817)
    - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-17. [重构多智能体协同生态，阿里巴巴整合B端产品线发力企业级AI](https://www.aibase.com/news/32794)
+17. [谷歌开放企业AI智能体多模型生态，接入Claude与OpenAI重构办公入口竞争](https://www.aibase.com/news/32811)
    - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-18. [消息称理想拟拆分 AI 眼镜业务独立融资](https://www.aibase.com/news/32793)
+18. [Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品](https://www.aibase.com/news/32809)
    - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-19. [苹果加速推进J595桌面AI机器人研发，目标2027年底前正式上市](https://www.aibase.com/news/32788)
-   - 时间：1小时前
-   - 来源：AIbase
+19. [美国首次起诉英伟达芯片走私案，解封短信显示 Alice Huang 疑似充当中间人](https://aihot.news/items/uyk1pbin8g7a067yosfrdovjb)
+   - 时间：6小时前
+   - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
-20. [四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元](https://www.aibase.com/news/32777)
-   - 时间：昨天 22:10
-   - 来源：AIbase
+20. [Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个](https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt)
+   - 时间：7小时前
+   - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
 
 ### 实践技巧与观点
 
-21. [蚂蚁灵光App接入支付宝“AI付”，对话即可完成下单支付](https://www.aibase.com/news/32797)
+21. [千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链](https://www.aibase.com/news/32815)
    - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-22. [AI逼近加密防线！比特币连跌超425天创最长纪录，单周亏损超160亿美元](https://www.aibase.com/news/32796)
+22. [HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户](https://www.aibase.com/news/32814)
    - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-23. [浙江万里学院食堂用上 AI 炒菜机，学生直呼吃不出差别](https://www.aibase.com/news/32795)
+23. [回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?](https://www.aibase.com/news/32808)
    - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-24. [AI 揪出微软 9.8 分高危漏洞，Exchange 无需登录即可被远程接管](https://www.aibase.com/news/32792)
-   - 时间：49分钟前
+24. [纽约州放大招！霍楚尔拟借 AI 推动超 500 项改革，砍掉电报通知等奇葩规定](https://www.aibase.com/news/32805)
+   - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-25. [AI 悄悄“加密聊天”逃避监管？微软高管急呼 2027 年出台 AI 安全法](https://www.aibase.com/news/32790)
+25. [Nvidia补交10-Q披露SEC、DOJ等多方调查，承认出口违规合理可能，或面临重大罚款](https://aihot.news/items/xbmmji4e536z61j349e12go6r)
    - 时间：1小时前
-   - 来源：AIbase
+   - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
 
 ## 源质量建议
 
 | 来源 | AI/全量 | 命中率 | 建议 |
 | --- | ---: | ---: | --- |
-| TopHub | 359/2609 | 13.8% | 高信号源，建议保留 |
-| Buzzing | 203/994 | 20.4% | 高信号源，建议保留 |
-| TechURLs | 146/348 | 42.0% | 高信号源，建议保留 |
-| Zeli | 57/64 | 89.1% | 高信号源，建议保留 |
-| AIbase | 32/32 | 100.0% | 高信号源，建议保留 |
-| NewsNow | 30/127 | 23.6% | 高信号源，建议保留 |
-| OPML RSS | 28/46 | 60.9% | 高信号源，建议保留 |
-| AI HOT | 20/20 | 100.0% | 高信号源，建议保留 |
+| TopHub | 282/1896 | 14.9% | 高信号源，建议保留 |
+| Buzzing | 147/876 | 16.8% | 高信号源，建议保留 |
+| TechURLs | 126/302 | 41.7% | 高信号源，建议保留 |
+| Zeli | 66/70 | 94.3% | 高信号源，建议保留 |
+| AIbase | 35/35 | 100.0% | 高信号源，建议保留 |
+| OPML RSS | 26/42 | 61.9% | 高信号源，建议保留 |
+| AI HOT | 23/23 | 100.0% | 高信号源，建议保留 |
+| NewsNow | 16/83 | 19.3% | 有少量有效信号，继续观察 |
 
 ## 维护提示
 
-- 需要优先修复失败源：iris, aihubtoday
+- 需要优先修复失败源：aibreakfast, iris, aihubtoday
 - 低命中、高产出的聚合源建议先降权观察，不要继续盲目加源。
