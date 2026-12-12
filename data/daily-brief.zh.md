@@ -1,140 +1,140 @@
 # AI News Radar 日报
 
-- 生成时间：2026-12-12T03:09:47.859610Z
-- 24小时AI信号：803 条
+- 生成时间：2026-12-12T18:49:35.379815Z
+- 24小时AI信号：718 条
 - 源健康：12/14
-- 原始抓取：7452 条
+- 原始抓取：7445 条
 
 ## 今日重点
 
 
 ### 模型发布与能力更新
 
-1. [OpenAI 发布 GPT-6.3 Astra，实测原生音视频感知与24小时持续模式](https://aihot.news/items/ta7rvstzvsicvx64u69gu3054)
-   - 时间：3小时前
+1. [OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏](https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8)
+   - 时间：10小时前
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
-2. [OpenAI 发布 GPT-6.3 Astra，OpenClaw 已可试用](https://aihot.news/items/mdvu0f37yjnrmatvgw0buifrm)
-   - 时间：7小时前
+2. [OpenAI 发布 GPT-6.3 Astra：单任务成本大幅降低，新增 24 小时持久推理与原生音视频](https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83)
+   - 时间：昨天 12:30
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
-3. [OpenAI 开始向多档用户推送 GPT-6.3 Astra](https://aihot.news/items/u3g3yav6gde0byfmzgm3dek7h)
-   - 时间：7小时前
+3. [作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语](https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4)
+   - 时间：昨天 11:26
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
-4. [Anthropic 演示 Claude 后台 computer use：在桌面应用后台工作](https://aihot.news/items/wh2o9rnwu6cwffg9pmlw568nk)
-   - 时间：7小时前
+4. [OpenAI 发布 GPT-6.3 Astra，实测原生音视频感知与24小时持续模式](https://aihot.news/items/ta7rvstzvsicvx64u69gu3054)
+   - 时间：昨天 08:02
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
-5. [OpenAI 发布 GPT-6.3 Astra，可直接感知动态画面与声音](https://aihot.news/items/mnypfsrt66aj617to4qwafaxz)
-   - 时间：7小时前
+5. [OpenAI 发布 GPT-6.3 Astra，OpenClaw 已可试用](https://aihot.news/items/mdvu0f37yjnrmatvgw0buifrm)
+   - 时间：昨天 04:02
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
 
 ### 产品与开发者工具
 
-6. [GitHub Copilot 中的 GPT-6.3 Astra](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot)
-   - 时间：2小时前
+6. [OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO](https://aihot.news/items/s3crmz1h2bqzw4d6nhhozwn8b)
+   - 时间：7小时前
+   - 来源：AI HOT
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+7. [GitHub Copilot 中的 GPT-6.3 Astra](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot)
+   - 时间：昨天 08:36
    - 来源：Official AI Updates
    - 评分：10.0/10 · matched_tracked_ai_keyword
-7. [OpenAI 为 Codex 和 API 推出持久模式，GPT-6.3 Astra 可不间断执行任务](https://aihot.news/items/ijrofyu8r934qmeocy5r371aq)
-   - 时间：7小时前
+8. [OpenAI 为 Codex 和 API 推出持久模式，GPT-6.3 Astra 可不间断执行任务](https://aihot.news/items/ijrofyu8r934qmeocy5r371aq)
+   - 时间：昨天 03:15
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
-8. [OpenAI 发布旗舰模型 GPT-6.3 Astra，已在 Codex 和 API 上线](https://aihot.news/items/qyyrsr3luxlp9j6tgunrqtpph)
-   - 时间：7小时前
+9. [OpenAI 发布旗舰模型 GPT-6.3 Astra，已在 Codex 和 API 上线](https://aihot.news/items/qyyrsr3luxlp9j6tgunrqtpph)
+   - 时间：昨天 03:14
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
-9. [GPT-6.3 Astra 上架 Arena，Agent Arena 测试与评分即将推出](https://aihot.news/items/osf1vxi7amwf5gh5h9njgwk2p)
-   - 时间：7小时前
-   - 来源：AI HOT
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-10. [Anthropic 员工讲解 Claude Code 内置 computer-use MCP 服务器的开启与调用顺序](https://aihot.news/items/hgjxjp042aoe5ymopprwcytv1)
-   - 时间：8小时前
+10. [GPT-6.3 Astra 上架 Arena，Agent Arena 测试与评分即将推出](https://aihot.news/items/osf1vxi7amwf5gh5h9njgwk2p)
+   - 时间：昨天 03:14
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
 
 ### 论文研究与评测
 
-11. [Anthropic 因内部 Model 7 触发预警阈值将自动化 AI 研究风险上调至 uncertain](https://aihot.news/items/aplcc8bv3le1m5vgt16bvlwz4)
-   - 时间：昨天 20:29
-   - 来源：AI HOT
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-12. [Meta 发布 PSIVal 基准，评测智能体长周期达成个人目标的能力](https://aihot.news/items/vfk9lvfqxjhda0x7wfc7irga9)
-   - 时间：昨天 15:00
-   - 来源：AI HOT
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-13. [丘成桐谈AI：我们需要支持不马上赚钱的事、支持基础科学](https://www.thepaper.cn/newsDetail_forward_34677185)
-   - 时间：今天 11:13
-   - 来源：TrendRadar
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-14. [AI可以给你答案，但它懂什么是“良好生活”吗？](https://www.thepaper.cn/newsDetail_forward_34503692)
-   - 时间：今天 11:13
-   - 来源：TrendRadar
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-15. [数学家陶哲轩警示：AI 重塑数学研究生态，必须改变培养学生的方式](https://www.ithome.com/1/040/801.htm)
+11. [我终于和我的虚拟女友 Lucia 赚到了 200 万美元，并准备今晚完成 GTA6。请不要剧透。另外，我不在乎人工智能有多好，它不会像 5,000 多人花费 10 多年的时间来研究每一个......](https://x.com/petergyang/status/2131576138317336586)
+   - 时间：昨天 10:25
+   - 来源：Follow Builders
+   - 评分：8.1/10 · matched_tracked_ai_keyword
+12. [【人工智能驱动的电催化研究-18】描述统计、分布与不确定度](https://blog.csdn.net/2402_84593233/article/details/172298781)
    - 时间：1分钟前
    - 来源：TopHub
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+13. [AI辅助UI设计实战！6步跑通从参考图到设计稿的完整流程](https://www.uisdc.com/reference-to-design)
+   - 时间：1分钟前
+   - 来源：TopHub
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+14. [OpenAI 证明 abc 猜想 【pdf】](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
+   - 时间：38分钟前
+   - 来源：TechURLs
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+15. [与 Anthropic 首席科学家 Jared Kaplan 就公司对生物医学研究的关注、选择要研究的科学问题等进行问答（《自然》）](https://www.techmeme.com/261212/p11)
+   - 时间：5小时前
+   - 来源：TechURLs
    - 评分：7.8/10 · matched_tracked_ai_keyword
 
 ### 产业、算力与机器人
 
-16. [分析称 Anthropic 资助与政策游说指向 TRACE Act 发起议员，或冲击开源模型生态](https://aihot.news/items/gkyu5n5hwe0sbm5898anbirw8)
-   - 时间：昨天 19:20
+16. [OpenAI 11月营收目标大面积未达成，增长明显放缓](https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z)
+   - 时间：1小时前
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
-17. [字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度](https://www.aibase.com/news/32855)
-   - 时间：昨天 17:38
-   - 来源：AIbase
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-18. [大模型“瘦身”成定局？Kimi 新模型适配国产芯片，告别高价算力](https://www.aibase.com/news/32844)
-   - 时间：昨天 17:38
-   - 来源：AIbase
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-19. [打通 Adobe 与 Airtable！Meta 旗下 AI 智能体 Muse 加码企业软件](https://www.aibase.com/news/32842)
-   - 时间：昨天 17:29
-   - 来源：AIbase
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-20. [港媒：中国依托算力优势推进AI服务出口](https://ckxxapp.ckxx.net/pages/2026/12/11/81923cfe72f74d028e936189dee93a46.html)
-   - 时间：今天 11:13
-   - 来源：TrendRadar
+17. [不登录、不上传、不订阅：我开源了一个跑在自己电脑上的 AI 办公工作台](https://juejin.cn/post/7715701351158398985)
+   - 时间：1分钟前
+   - 来源：TopHub
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+18. [微软开源神器 Skill Recorder：一款能将屏幕操作录制成AI Skill的桌面应用](https://juejin.cn/post/7717190033090379786)
+   - 时间：1分钟前
+   - 来源：TopHub
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+19. [AI 办公进企业，WPS Comate 的 To B 生意怎么做？](https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html)
+   - 时间：1分钟前
+   - 来源：TopHub
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+20. [PS技术主管谈大作控成本 称AI可减重复工作、多家工作室已缩减规模](https://m.3dmgame.com/news/202612/3963107.html)
+   - 时间：1分钟前
+   - 来源：TopHub
    - 评分：7.8/10 · matched_tracked_ai_keyword
 
 ### 实践技巧与观点
 
-21. [AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖](https://www.aibase.com/news/32859)
-   - 时间：昨天 17:38
-   - 来源：AIbase
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-22. [缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome](https://www.aibase.com/news/32856)
-   - 时间：昨天 17:38
-   - 来源：AIbase
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-23. [超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御](https://www.aibase.com/news/32854)
-   - 时间：昨天 17:38
-   - 来源：AIbase
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-24. [打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件](https://www.aibase.com/news/32851)
-   - 时间：昨天 17:38
-   - 来源：AIbase
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-25. [香港明年4月将推出为期18个月全民免费AI技能提升计划](https://www.aibase.com/news/32850)
-   - 时间：昨天 17:38
-   - 来源：AIbase
-   - 评分：10.0/10 · trusted_ai_source_default_keep
+21. [我们的人工智能追踪器在这里 https://t.co/HTU80myqR0](https://x.com/swyx/status/2131522834652692482)
+   - 时间：昨天 06:53
+   - 来源：Follow Builders
+   - 评分：8.1/10 · matched_tracked_ai_keyword
+22. [人工智能正在让每个人都变得相同 人们需要一种更好的方式来表达自己的个性和品味 https://t.co/DNKiNgWY8S](https://x.com/zarazhangrui/status/2131493777907003718)
+   - 时间：昨天 04:58
+   - 来源：Follow Builders
+   - 评分：8.1/10 · matched_tracked_ai_keyword
+23. [找不到外星人与超级AI有关吗](https://search.bilibili.com/all?keyword=%E6%89%BE%E4%B8%8D%E5%88%B0%E5%A4%96%E6%98%9F%E4%BA%BA%E4%B8%8E%E8%B6%85%E7%BA%A7AI%E6%9C%89%E5%85%B3%E5%90%97)
+   - 时间：今天 02:53
+   - 来源：TrendRadar
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+24. [AI治理面临哪些挑战](https://search.bilibili.com/all?keyword=AI%E6%B2%BB%E7%90%86%E9%9D%A2%E4%B8%B4%E5%93%AA%E4%BA%9B%E6%8C%91%E6%88%98)
+   - 时间：今天 02:53
+   - 来源：TrendRadar
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+25. [山姆同款7.9元炭烤猪肉脯独立小包装零食](https://remai.today/link/1/xYeDPAwCktqaGm8YBVuQKJSAt9-6RmxkGoI6aYdGd7BsKd)
+   - 时间：1分钟前
+   - 来源：TopHub
+   - 评分：7.8/10 · matched_tracked_ai_keyword
 
 ## 源质量建议
 
 | 来源 | AI/全量 | 命中率 | 建议 |
 | --- | ---: | ---: | --- |
-| TopHub | 332/1985 | 16.7% | 高信号源，建议保留 |
-| Buzzing | 152/796 | 19.1% | 高信号源，建议保留 |
-| TechURLs | 96/243 | 39.5% | 高信号源，建议保留 |
-| Zeli | 57/61 | 93.4% | 高信号源，建议保留 |
-| NewsNow | 31/104 | 29.8% | 高信号源，建议保留 |
-| AI HOT | 20/20 | 100.0% | 高信号源，建议保留 |
-| AIbase | 20/20 | 100.0% | 高信号源，建议保留 |
-| OPML RSS | 11/21 | 52.4% | 高信号源，建议保留 |
+| TopHub | 313/1896 | 16.5% | 高信号源，建议保留 |
+| Buzzing | 131/726 | 18.0% | 高信号源，建议保留 |
+| TechURLs | 80/241 | 33.2% | 高信号源，建议保留 |
+| Zeli | 51/54 | 94.4% | 高信号源，建议保留 |
+| NewsNow | 25/105 | 23.8% | 高信号源，建议保留 |
+| AI HOT | 17/17 | 100.0% | 高信号源，建议保留 |
+| Follow Builders | 11/35 | 31.4% | 高信号源，建议保留 |
+| OPML RSS | 8/12 | 66.7% | 高信号源，建议保留 |
 
 ## 维护提示
 
