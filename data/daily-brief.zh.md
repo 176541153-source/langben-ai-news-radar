@@ -1,9 +1,9 @@
 # AI News Radar 日报
 
-- 生成时间：2026-12-20T19:31:05.093851Z
-- 24小时AI信号：797 条
+- 生成时间：2026-12-20T22:42:17.080534Z
+- 24小时AI信号：842 条
 - 源健康：12/14
-- 原始抓取：6607 条
+- 原始抓取：6478 条
 
 ## 今日重点
 
@@ -11,23 +11,23 @@
 ### 模型发布与能力更新
 
 1. [OpenAI 称内部 AI 模型提出 Birch and Swinnerton-Dyer 猜想证明](https://aihot.news/items/boi4fn05liwezqfdwpa68reup)
-   - 时间：8小时前
+   - 时间：11小时前
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
 2. [OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想](https://aihot.news/items/flv25a9dmvw9dy4yals2bp92w)
    - 时间：昨天 13:59
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
-3. [不敢相信我花了 2,000 日元买了这张 GPT 图像 1 级 AI 😂 https://t.co/HKmQNR9OmD](https://x.com/petergyang/status/2134413847683600843)
-   - 时间：昨天 06:21
-   - 来源：Follow Builders
-   - 评分：8.9/10 · matched_tracked_ai_keyword
-4. [you can now walk into my screensaver 日月潭 is now an open world multiplayer game with cars, boats, live weather, voice acting, side quests, a radio station and a phone with 9 apps all in your browser made with gpt-6.3 a...](https://x.com/ryolu_/status/2134499713105920390)
+3. [you can now walk into my screensaver 日月潭 is now an open world multiplayer game with cars, boats, live weather, voice acting, side quests, a radio station and a phone with 9 apps all in your browser made with gpt-6.3 a...](https://x.com/ryolu_/status/2134499713105920390)
    - 时间：昨天 12:02
    - 来源：Follow Builders
    - 评分：8.5/10 · matched_tracked_ai_keyword
-5. [杨立昆带头喊出“DeClaude”，Anthropic封锁AI研发，把硅谷惹毛了](https://view.inews.qq.com/a/20261220A08NZR00)
-   - 时间：今天 03:34
+4. [杨立昆带头喊出“DeClaude”，Anthropic封锁AI研发，把硅谷惹毛了](https://view.inews.qq.com/a/20261220A08NZR00)
+   - 时间：今天 06:46
+   - 来源：TrendRadar
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+5. [AI模型Token迎“量价齐升”：闭源均价不到一月大涨35%](https://view.inews.qq.com/a/20261220A0DCTN00)
+   - 时间：今天 06:46
    - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
 
@@ -38,19 +38,19 @@
    - 来源：Follow Builders
    - 评分：8.1/10 · matched_tracked_ai_keyword
 7. [e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤](https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r)
-   - 时间：9小时前
+   - 时间：昨天 18:00
    - 来源：OPML RSS
    - 评分：7.9/10 · matched_tracked_ai_keyword
-8. [马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速](https://www.qbitai.com/2026/12/518024.html)
+8. [按下回车之后，Agent 到底做了什么？——从 DeepSeek Harness 源码看一次完整执行](https://www.51cto.com/article/864364.html)
    - 时间：1分钟前
    - 来源：TopHub
    - 评分：7.8/10 · matched_tracked_ai_keyword
-9. [AI 日刊 · Daily AI Digest,造了个AI每日自动更新内容的AI日刊网站](https://blog.csdn.net/qq8864/article/details/172794984)
+9. [Epic更新条款 禁止用《堡垒之夜》等游戏内容训练生成式AI](https://m.3dmgame.com/news/202612/3963725.html)
    - 时间：1分钟前
    - 来源：TopHub
    - 评分：7.8/10 · matched_tracked_ai_keyword
-10. [Morgen MCP - 通过询问 Claude 或 ChatGPT 来规划你的一天](https://www.producthunt.com/r/3YNG5BKDXI2QEB)
-   - 时间：19分钟前
+10. [没能以74美元买到Anthropic股票？这3只工业股每当Anthropic在数据中心上花一美元，它们就能获利。 - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/didnt-anthropic-shares-74-3-160301054.html)
+   - 时间：18分钟前
    - 来源：Buzzing
    - 评分：7.8/10 · matched_tracked_ai_keyword
 
@@ -60,20 +60,20 @@
    - 时间：昨天 13:10
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
-12. [Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”](https://www.ithome.com/1/044/836.htm)
-   - 时间：今天 03:34
+12. [AIHOT 日报 · 2026-12-20 — Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制](https://aihot.news/daily/2026-12-20)
+   - 时间：昨天 08:00
+   - 来源：AI HOT
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+13. [【早报】Anthropic将限制下一代Opus模型参与大模型预训练研究](https://www.cls.cn/detail/2566897)
+   - 时间：今天 06:46
    - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
-13. [多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027](https://www.qbitai.com/2026/12/518027.html)
-   - 时间：1分钟前
-   - 来源：TopHub
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-14. [【早报】Anthropic将限制下一代Opus模型参与大模型预训练研究](https://www.cls.cn/detail/2566897)
-   - 时间：23分钟前
+14. [Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”](https://www.ithome.com/1/044/836.htm)
+   - 时间：11分钟前
    - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
-15. [Nvidia 加入了对 Anthropic 研究区块的强烈反对，马斯克也同意](https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence)
-   - 时间：2小时前
+15. [对 Anthropic 的 LLM 预训练研究模块的强烈反对，该模块豁免了自己的模型：批评者称它抑制了竞争，使世界变得不那么安全等等（Tejas Kumar/Tejas 的博客）](https://www.techmeme.com/261220/p18)
+   - 时间：1小时前
    - 来源：TechURLs
    - 评分：7.8/10 · matched_tracked_ai_keyword
 
@@ -83,42 +83,42 @@
    - 时间：昨天 11:32
    - 来源：Follow Builders
    - 评分：8.1/10 · matched_tracked_ai_keyword
-17. [华硕董事长施崇棠：物理 AI 将是下一波重要发展，华硕将推出人形机器人](https://www.ithome.com/1/044/824.htm)
-   - 时间：今天 03:34
+17. [Show HN: 在 Ant Rattle 中请求 GPU 支持](https://github.com/anthropics/rattle/issues/1445)
+   - 时间：2分钟前
+   - 来源：Buzzing
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+18. [华硕董事长施崇棠：物理 AI 将是下一波重要发展，华硕将推出人形机器人](https://www.ithome.com/1/044/824.htm)
+   - 时间：11分钟前
    - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
-18. [OpenAI 被曝面临更严苛的融资条件，贷款期限由 5 年缩短至 3 年](https://www.ithome.com/1/044/808.htm)
-   - 时间：今天 03:34
+19. [OpenAI 被曝面临更严苛的融资条件，贷款期限由 5 年缩短至 3 年](https://www.ithome.com/1/044/808.htm)
+   - 时间：11分钟前
    - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
-19. [联邦贸易委员会和司法部表示大型人工智能“反向收购”需要提交合并备案](https://daily.dev/posts/ftc-and-doj-say-large-ai-reverse-acquihires-need-a-merger-filing-ir7zteruz)
-   - 时间：1分钟前
-   - 来源：TopHub
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-20. [鸿蒙 PC 适配实录：用 ArkTS 实现 LobeHub 风格的开源本地 AI 对话客户端（HAP + SSE 流式 + 真机验证）](https://blog.csdn.net/weixin_52258054/article/details/172794283)
-   - 时间：1分钟前
-   - 来源：TopHub
+20. [Anthropic 将为数据中心业主 52.5 亿美元的债务融资支付利息](https://www.techradar.com/pro/anthropic-is-offering-to-pay-the-interest-on-a-data-center-landlords-usd5-25-billion-debt-financing)
+   - 时间：2小时前
+   - 来源：TechURLs
    - 评分：7.8/10 · matched_tracked_ai_keyword
 
 ### 实践技巧与观点
 
-21. [嘿@Blizzard_Ent @StarCraft 我想你正在关注人工智能和游戏中正在发生的事情。希望现在星际争霸不会再花四年时间吧？ https://t.co/9j3Vn9Sfxw](https://x.com/petergyang/status/2134410824852873335)
-   - 时间：昨天 06:09
-   - 来源：Follow Builders
-   - 评分：8.1/10 · matched_tracked_ai_keyword
-22. [16" 机型＜1kg：LG 公布 gram Pro 2027 AI (16Z99V) 超轻薄本](https://www.ithome.com/1/044/812.htm)
-   - 时间：今天 03:34
+21. [邱振毅：当人人都AI之后](https://www.zaochenbao.com/news/opinion/202612/2087513.html)
+   - 时间：今天 06:46
    - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
-23. [邱振毅：当人人都AI之后](https://www.zaochenbao.com/news/opinion/202612/2087513.html)
-   - 时间：今天 03:34
-   - 来源：TrendRadar
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-24. [布鲁可积木人 奥特曼群星版11端盒光之纽带 潮玩男生玩具圣诞礼物](https://remai.today/link/2/7XTFoF57M8hdh0aN75qkdh0aN75qkT_3jk97b1xkqFhxDu8Zu)
+22. [布鲁可积木人 奥特曼群星版11端盒光之纽带 潮玩男生玩具圣诞礼物](https://remai.today/link/2/7XTFoF57M8hdh0y4WxUodh0y4WxUoT_3jk97b1xkqFhxDu8Zu)
    - 时间：1分钟前
    - 来源：TopHub
    - 评分：7.8/10 · matched_tracked_ai_keyword
-25. [vivoS50t【田曦薇同款】 12+512 告白 主摄级长焦Live 高通第三代骁龙8s 超声波指纹2.0 AI拍照手机](https://remai.today/link/2/nwQ1d1phITADNApOhpyWDNApOhpyWQ_3erEhOiPsR1Nw1Bbep)
+23. [vivoS50t【田曦薇同款】 12+512 告白 主摄级长焦Live 高通第三代骁龙8s 超声波指纹2.0 AI拍照手机](https://remai.today/link/2/nwQ1d1phITADNAe1ZaQGDNAe1ZaQGQ_3erEhOiPsR1Nw1Bbep)
+   - 时间：1分钟前
+   - 来源：TopHub
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+24. [2025 年数字进展与趋势报告：夯实人工智能基础](https://www.199it.com/archives/1852883.html)
+   - 时间：1分钟前
+   - 来源：TopHub
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+25. [美国参议员 Josh Hawley 提议全国暂停 AI 数据中心建设，直至为承受高额电费的美国家庭提供帮助](https://www.techradar.com/pro/us-senator-josh-hawley-proposes-nationwide-moratorium-on-ai-data-centers-until-help-can-be-given-to-american-families-who-bear-the-burden-of-high-utility-bills)
    - 时间：1分钟前
    - 来源：TopHub
    - 评分：7.8/10 · matched_tracked_ai_keyword
@@ -127,14 +127,14 @@
 
 | 来源 | AI/全量 | 命中率 | 建议 |
 | --- | ---: | ---: | --- |
-| TopHub | 407/2477 | 16.4% | 高信号源，建议保留 |
-| Buzzing | 163/850 | 19.2% | 高信号源，建议保留 |
-| TechURLs | 78/220 | 35.5% | 高信号源，建议保留 |
-| Zeli | 34/38 | 89.5% | 高信号源，建议保留 |
-| NewsNow | 24/104 | 23.1% | 高信号源，建议保留 |
-| Follow Builders | 6/21 | 28.6% | 高信号源，建议保留 |
-| AI HOT | 3/3 | 100.0% | 高信号源，建议保留 |
-| OPML RSS | 2/6 | 33.3% | 高信号源，建议保留 |
+| TopHub | 440/2489 | 17.7% | 高信号源，建议保留 |
+| Buzzing | 170/850 | 20.0% | 高信号源，建议保留 |
+| TechURLs | 83/225 | 36.9% | 高信号源，建议保留 |
+| Zeli | 35/39 | 89.7% | 高信号源，建议保留 |
+| NewsNow | 25/104 | 24.0% | 高信号源，建议保留 |
+| AI HOT | 4/4 | 100.0% | 高信号源，建议保留 |
+| Follow Builders | 3/12 | 25.0% | 高信号源，建议保留 |
+| OPML RSS | 2/5 | 40.0% | 高信号源，建议保留 |
 
 ## 维护提示
 
