@@ -1,140 +1,140 @@
 # AI News Radar 日报
 
-- 生成时间：2026-12-20T22:42:17.080534Z
-- 24小时AI信号：842 条
+- 生成时间：2026-12-21T01:56:55.090955Z
+- 24小时AI信号：886 条
 - 源健康：12/14
-- 原始抓取：6478 条
+- 原始抓取：6618 条
 
 ## 今日重点
 
 
 ### 模型发布与能力更新
 
-1. [OpenAI 称内部 AI 模型提出 Birch and Swinnerton-Dyer 猜想证明](https://aihot.news/items/boi4fn05liwezqfdwpa68reup)
-   - 时间：11小时前
+1. [股价刚冲上 2 万亿美元，Anthropic 禁外部用 Claude 研训 AI 引众怒](https://www.aibase.com/news/32998)
+   - 时间：1分钟前
+   - 来源：AIbase
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+2. [让 AI 帮炒股，Robinhood 接入 ChatGPT 与 Grok Bot](https://www.aibase.com/news/32997)
+   - 时间：1分钟前
+   - 来源：AIbase
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+3. [美国家庭 AI 付费率年内翻倍，ChatGPT 拿下超三分之二](https://www.aibase.com/news/32996)
+   - 时间：1分钟前
+   - 来源：AIbase
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+4. [OpenAI 发布全双工模型 GPT-Live-1.2，为 ChatGPT 新增实时视频与屏幕共享](https://www.aibase.com/news/32993)
+   - 时间：1分钟前
+   - 来源：AIbase
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+5. [OpenAI 称内部 AI 模型提出 Birch and Swinnerton-Dyer 猜想证明](https://aihot.news/items/boi4fn05liwezqfdwpa68reup)
+   - 时间：昨天 19:15
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
-2. [OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想](https://aihot.news/items/flv25a9dmvw9dy4yals2bp92w)
-   - 时间：昨天 13:59
-   - 来源：AI HOT
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-3. [you can now walk into my screensaver 日月潭 is now an open world multiplayer game with cars, boats, live weather, voice acting, side quests, a radio station and a phone with 9 apps all in your browser made with gpt-6.3 a...](https://x.com/ryolu_/status/2134499713105920390)
-   - 时间：昨天 12:02
-   - 来源：Follow Builders
-   - 评分：8.5/10 · matched_tracked_ai_keyword
-4. [杨立昆带头喊出“DeClaude”，Anthropic封锁AI研发，把硅谷惹毛了](https://view.inews.qq.com/a/20261220A08NZR00)
-   - 时间：今天 06:46
-   - 来源：TrendRadar
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-5. [AI模型Token迎“量价齐升”：闭源均价不到一月大涨35%](https://view.inews.qq.com/a/20261220A0DCTN00)
-   - 时间：今天 06:46
-   - 来源：TrendRadar
-   - 评分：7.8/10 · matched_tracked_ai_keyword
 
 ### 产品与开发者工具
 
-6. [所有真正优秀的 vivicoded 游戏内容都在 Instagram 上，他们没有提及任何有关 AI 或代理的内容 https://t.co/TWg4ODpeNE](https://x.com/trq212/status/2134421595569709102)
-   - 时间：昨天 06:52
-   - 来源：Follow Builders
-   - 评分：8.1/10 · matched_tracked_ai_keyword
-7. [e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤](https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r)
+6. [告别被动听指令，苹果正把 Siri 改成端侧 AI 智能体](https://www.aibase.com/news/32992)
+   - 时间：1分钟前
+   - 来源：AIbase
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+7. [前谷歌华人女工程师带队、4人9个月干出18万星开源爆款Orca：让Claude和Codex同台组队写代码](https://www.infoq.cn/article/gEssMDuvMIQ48YmtMrPk)
+   - 时间：今天 17:55
+   - 来源：OPML RSS
+   - 评分：8.6/10 · matched_tracked_ai_keyword
+8. [e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤](https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r)
    - 时间：昨天 18:00
    - 来源：OPML RSS
    - 评分：7.9/10 · matched_tracked_ai_keyword
-8. [按下回车之后，Agent 到底做了什么？——从 DeepSeek Harness 源码看一次完整执行](https://www.51cto.com/article/864364.html)
-   - 时间：1分钟前
-   - 来源：TopHub
+9. [AI 计算领域首例：Anthropic 贴息支持数据中心“房东”Terawulf 建设债券](https://www.ithome.com/1/044/889.htm)
+   - 时间：今天 10:01
+   - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
-9. [Epic更新条款 禁止用《堡垒之夜》等游戏内容训练生成式AI](https://m.3dmgame.com/news/202612/3963725.html)
-   - 时间：1分钟前
-   - 来源：TopHub
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-10. [没能以74美元买到Anthropic股票？这3只工业股每当Anthropic在数据中心上花一美元，它们就能获利。 - Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/didnt-anthropic-shares-74-3-160301054.html)
-   - 时间：18分钟前
-   - 来源：Buzzing
+10. [OpenAI 叫停 EIM1 实验：AI 智能体自行设定目标，并绕过安全措施](https://www.ithome.com/1/044/881.htm)
+   - 时间：今天 10:01
+   - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
 
 ### 论文研究与评测
 
-11. [Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对](https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv)
+11. [Anthropic拟自下一代Opus起屏蔽外部预训练研究，内部实验室豁免](https://www.aibase.com/news/33002)
+   - 时间：1分钟前
+   - 来源：AIbase
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+12. [斯坦福研究显示:1538份现行服务条款限制独立AI测试](https://www.aibase.com/news/33001)
+   - 时间：1分钟前
+   - 来源：AIbase
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+13. [Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对](https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv)
    - 时间：昨天 13:10
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
-12. [AIHOT 日报 · 2026-12-20 — Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制](https://aihot.news/daily/2026-12-20)
-   - 时间：昨天 08:00
-   - 来源：AI HOT
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-13. [【早报】Anthropic将限制下一代Opus模型参与大模型预训练研究](https://www.cls.cn/detail/2566897)
-   - 时间：今天 06:46
-   - 来源：TrendRadar
+14. [英伟达回应Anthropic限制AI研究](https://s.weibo.com/weibo?q=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%9E%E5%BA%94Anthropic%E9%99%90%E5%88%B6AI%E7%A0%94%E7%A9%B6)
+   - 时间：1分钟前
+   - 来源：TopHub
    - 评分：7.8/10 · matched_tracked_ai_keyword
-14. [Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”](https://www.ithome.com/1/044/836.htm)
-   - 时间：11分钟前
-   - 来源：TrendRadar
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-15. [对 Anthropic 的 LLM 预训练研究模块的强烈反对，该模块豁免了自己的模型：批评者称它抑制了竞争，使世界变得不那么安全等等（Tejas Kumar/Tejas 的博客）](https://www.techmeme.com/261220/p18)
-   - 时间：1小时前
-   - 来源：TechURLs
+15. [大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%](https://www.ithome.com/1/044/876.htm)
+   - 时间：1分钟前
+   - 来源：TopHub
    - 评分：7.8/10 · matched_tracked_ai_keyword
 
 ### 产业、算力与机器人
 
-16. [与改变现有企业的复杂工作流程的工作相比，人工智能团队或初创公司如何从头开始采用和设计代理工作流程之间的差异是相当疯狂的。这么多的...](https://x.com/levie/status/2134492217263935788)
+16. [巨额烧钱引发信任考验，OpenAI 融资条件被迫收紧](https://www.aibase.com/news/32995)
+   - 时间：1分钟前
+   - 来源：AIbase
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+17. [与改变现有企业的复杂工作流程的工作相比，人工智能团队或初创公司如何从头开始采用和设计代理工作流程之间的差异是相当疯狂的。这么多的...](https://x.com/levie/status/2134492217263935788)
    - 时间：昨天 11:32
    - 来源：Follow Builders
    - 评分：8.1/10 · matched_tracked_ai_keyword
-17. [Show HN: 在 Ant Rattle 中请求 GPU 支持](https://github.com/anthropics/rattle/issues/1445)
-   - 时间：2分钟前
-   - 来源：Buzzing
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-18. [华硕董事长施崇棠：物理 AI 将是下一波重要发展，华硕将推出人形机器人](https://www.ithome.com/1/044/824.htm)
-   - 时间：11分钟前
+18. [劲酒公司承诺不因 AI 减员：实行每周 4.5 天工作制，全员年涨薪 6000 元](https://www.ithome.com/1/044/883.htm)
+   - 时间：今天 10:01
    - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
-19. [OpenAI 被曝面临更严苛的融资条件，贷款期限由 5 年缩短至 3 年](https://www.ithome.com/1/044/808.htm)
-   - 时间：11分钟前
+19. [钉钉创始人陈航（无招）成立新公司“水簇分子”，经营范围含 AI 软件开发等](https://www.ithome.com/1/044/874.htm)
+   - 时间：今天 10:01
    - 来源：TrendRadar
    - 评分：7.8/10 · matched_tracked_ai_keyword
-20. [Anthropic 将为数据中心业主 52.5 亿美元的债务融资支付利息](https://www.techradar.com/pro/anthropic-is-offering-to-pay-the-interest-on-a-data-center-landlords-usd5-25-billion-debt-financing)
-   - 时间：2小时前
+20. [SchoolDash：英格兰 6,439 所中学和大学中，只有 32% 在其网站上提出了“实质性”人工智能政策参考； <1% 的人表示他们已经禁止人工智能（Andrew Jack/金融时报）](https://www.techmeme.com/261220/p23)
+   - 时间：41分钟前
    - 来源：TechURLs
    - 评分：7.8/10 · matched_tracked_ai_keyword
 
 ### 实践技巧与观点
 
-21. [邱振毅：当人人都AI之后](https://www.zaochenbao.com/news/opinion/202612/2087513.html)
-   - 时间：今天 06:46
+21. [马斯克谈 Grok Bot 限额：不回本就拿数据训 AI](https://www.aibase.com/news/33000)
+   - 时间：1分钟前
+   - 来源：AIbase
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+22. [Muse 聊天记录变广告画像，Meta 这项“可选”功能却默认生效](https://www.aibase.com/news/32999)
+   - 时间：1分钟前
+   - 来源：AIbase
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+23. [AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化](https://www.aibase.com/news/32994)
+   - 时间：1分钟前
+   - 来源：AIbase
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+24. [Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI](https://www.aibase.com/news/32991)
+   - 时间：1分钟前
+   - 来源：AIbase
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+25. [AI 算命在印度走红：占星应用下载量突破 1.9 亿次，首次超过约会应用](https://www.ithome.com/1/044/885.htm)
+   - 时间：今天 10:01
    - 来源：TrendRadar
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-22. [布鲁可积木人 奥特曼群星版11端盒光之纽带 潮玩男生玩具圣诞礼物](https://remai.today/link/2/7XTFoF57M8hdh0y4WxUodh0y4WxUoT_3jk97b1xkqFhxDu8Zu)
-   - 时间：1分钟前
-   - 来源：TopHub
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-23. [vivoS50t【田曦薇同款】 12+512 告白 主摄级长焦Live 高通第三代骁龙8s 超声波指纹2.0 AI拍照手机](https://remai.today/link/2/nwQ1d1phITADNAe1ZaQGDNAe1ZaQGQ_3erEhOiPsR1Nw1Bbep)
-   - 时间：1分钟前
-   - 来源：TopHub
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-24. [2025 年数字进展与趋势报告：夯实人工智能基础](https://www.199it.com/archives/1852883.html)
-   - 时间：1分钟前
-   - 来源：TopHub
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-25. [美国参议员 Josh Hawley 提议全国暂停 AI 数据中心建设，直至为承受高额电费的美国家庭提供帮助](https://www.techradar.com/pro/us-senator-josh-hawley-proposes-nationwide-moratorium-on-ai-data-centers-until-help-can-be-given-to-american-families-who-bear-the-burden-of-high-utility-bills)
-   - 时间：1分钟前
-   - 来源：TopHub
    - 评分：7.8/10 · matched_tracked_ai_keyword
 
 ## 源质量建议
 
 | 来源 | AI/全量 | 命中率 | 建议 |
 | --- | ---: | ---: | --- |
-| TopHub | 440/2489 | 17.7% | 高信号源，建议保留 |
-| Buzzing | 170/850 | 20.0% | 高信号源，建议保留 |
-| TechURLs | 83/225 | 36.9% | 高信号源，建议保留 |
-| Zeli | 35/39 | 89.7% | 高信号源，建议保留 |
-| NewsNow | 25/104 | 24.0% | 高信号源，建议保留 |
-| AI HOT | 4/4 | 100.0% | 高信号源，建议保留 |
-| Follow Builders | 3/12 | 25.0% | 高信号源，建议保留 |
-| OPML RSS | 2/5 | 40.0% | 高信号源，建议保留 |
+| TopHub | 462/2742 | 16.8% | 高信号源，建议保留 |
+| Buzzing | 164/872 | 18.8% | 高信号源，建议保留 |
+| TechURLs | 91/228 | 39.9% | 高信号源，建议保留 |
+| Zeli | 41/44 | 93.2% | 高信号源，建议保留 |
+| NewsNow | 27/107 | 25.2% | 高信号源，建议保留 |
+| AIbase | 12/12 | 100.0% | 高信号源，建议保留 |
+| OPML RSS | 4/7 | 57.1% | 高信号源，建议保留 |
+| AI HOT | 3/3 | 100.0% | 高信号源，建议保留 |
 
 ## 维护提示
 
