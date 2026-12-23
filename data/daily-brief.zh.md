@@ -1,125 +1,125 @@
 # AI News Radar 日报
 
-- 生成时间：2026-12-22T21:21:17.670055Z
-- 24小时AI信号：1048 条
-- 源健康：12/14
-- 原始抓取：6681 条
+- 生成时间：2026-12-23T08:38:15.533487Z
+- 24小时AI信号：944 条
+- 源健康：11/14
+- 原始抓取：6636 条
 
 ## 今日重点
 
 
 ### 模型发布与能力更新
 
-1. [Google DeepMind 访谈：Melvin Johnson 讲解 Gemini 后训练与 Helium 发布背后的方法](https://aihot.news/items/jzk38djkqjpl2ymp0n65gees3)
-   - 时间：2小时前
-   - 来源：AI HOT
+1. [ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单](https://www.aibase.com/news/33071)
+   - 时间：1分钟前
+   - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-2. [OpenAI 发布 GPT-6.2 Cyber，可几乎无需人工介入破解路由器固件](https://aihot.news/items/slk6uh78mx8imgimnx0qed815)
-   - 时间：2小时前
-   - 来源：AI HOT
+2. [Kimi 给全体会员重置周额度，百万上下文模型敞开用](https://www.aibase.com/news/33068)
+   - 时间：1分钟前
+   - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-3. [Anthropic OSS Scanner 发布两个月已促成开源项目修补超 21000 个问题](https://aihot.news/items/sbi7xxiei2rtchpamq4gfhd8k)
-   - 时间：3小时前
-   - 来源：AI HOT
+3. [百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash](https://www.aibase.com/news/33066)
+   - 时间：1分钟前
+   - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-4. [OpenAI 发布 Voyager 计划首个模型 GPT-Ada，Anthropic 推出 Claude Sonnet / Opus 5.6](https://aihot.news/items/az3c3cq83tnxux1133youz0i3)
-   - 时间：8小时前
-   - 来源：AI HOT
+4. [李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界](https://www.aibase.com/news/33063)
+   - 时间：1分钟前
+   - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-5. [昆仑万维发布Mureka V9.6，重回AA人声榜全球第一、器乐榜第二](https://www.aibase.com/news/33040)
-   - 时间：昨天 15:53
+5. [Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费](https://www.aibase.com/news/33062)
+   - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
 
 ### 产品与开发者工具
 
-6. [Claude Sonnet 5.6 (Max) 在 Agent Arena Index 以 1346 分首秀第 4 名](https://aihot.news/items/f1ut47bdbui5iu793ddtvv5qp)
-   - 时间：18分钟前
-   - 来源：AI HOT
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-7. [Google DeepMind 介绍 AI Agent 安全监督智能体并开始在 Google Antigravity 和 Gemini app 推出](https://aihot.news/items/npqocaykhnau5s3rsf42p4qs1)
-   - 时间：7小时前
-   - 来源：AI HOT
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-8. [Google 删文承认 AI 搜索让点击进入网站的用户大幅减少](https://aihot.news/items/qqtyh09pic0y29j2o2hb7t6wq)
-   - 时间：7小时前
-   - 来源：AI HOT
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-9. [AI 替你约饭局！Meta 上线 Muse Network 打通好友助手](https://www.aibase.com/news/33042)
-   - 时间：昨天 15:53
+6. [Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级](https://www.aibase.com/news/33070)
+   - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-10. [躺着也能管 AI 写代码！谷歌 Antigravity 原生 App 登陆双端](https://www.aibase.com/news/33033)
-   - 时间：昨天 15:53
+7. [微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件](https://www.aibase.com/news/33069)
+   - 时间：1分钟前
    - 来源：AIbase
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+8. [纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现](https://www.aibase.com/news/33067)
+   - 时间：1分钟前
+   - 来源：AIbase
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+9. [法典 CLI 0.180.0](https://developers.openai.com/codex/changelog)
+   - 时间：8小时前
+   - 来源：Official AI Updates
+   - 评分：10.0/10 · matched_tracked_ai_keyword
+10. [Claude Sonnet 5.6 (Max) 在 Agent Arena Index 以 1346 分首秀第 4 名](https://aihot.news/items/f1ut47bdbui5iu793ddtvv5qp)
+   - 时间：11小时前
+   - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
 
 ### 论文研究与评测
 
 11. [Mistral 宣布成立 Mistral Discovery 科学发现研究团队](https://aihot.news/items/tygh3vsjpzn856mpwxcwsvhqh)
-   - 时间：9小时前
+   - 时间：昨天 20:00
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
-12. [AI用一句话就能生成游戏，游戏人在激动什么、又在担心什么](https://www.thepaper.cn/newsDetail_forward_34752256)
-   - 时间：今天 05:33
-   - 来源：TrendRadar
+12. [这太疯狂了：Anthropic 为其内部代理提供了对其虚拟机的根访问权限，包括修改负责监控它们的“软件”的能力。独立研究人员发现特工可以建立......](https://x.com/amasad/status/2135570305913651466)
+   - 时间：5小时前
+   - 来源：Follow Builders
+   - 评分：8.5/10 · matched_tracked_ai_keyword
+13. [如何看待人大高瓴「AI 天才」董冠 t(卡比) 多篇论文涉嫌造假？](https://www.zhihu.com/question/2118432967085265126)
+   - 时间：1分钟前
+   - 来源：TopHub
    - 评分：7.8/10 · matched_tracked_ai_keyword
-13. [OpenAI says every research job involving inference now needs an approved safety case, enforced via its Control Room system, following the Hugging Face incident (OpenAI)](https://www.techmeme.com/261222/p39)
-   - 时间：41分钟前
-   - 来源：TechURLs
+14. [突发，Anthropic一夜甩出222篇论文，密码学又大爆炸了](https://www.36kr.com/p/4124026159157257)
+   - 时间：1分钟前
+   - 来源：TopHub
    - 评分：7.8/10 · matched_tracked_ai_keyword
-14. [研究发现，Anthropic的内部管控不足以检测“失控”的AI智能体](https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1)
-   - 时间：1小时前
-   - 来源：Buzzing
-   - 评分：7.8/10 · matched_tracked_ai_keyword
-15. [评估人员警告：人类无法全面监控 Anthropic 的 AI](https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns)
-   - 时间：2小时前
-   - 来源：Buzzing
+15. [AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra](https://www.qbitai.com/2026/12/518952.html)
+   - 时间：1分钟前
+   - 来源：TopHub
    - 评分：7.8/10 · matched_tracked_ai_keyword
 
 ### 产业、算力与机器人
 
-16. [美国国会全票通过 AI 芯片出口管制法案，威胁中美贸易休战](https://aihot.news/items/wn1gputkebhrh6liokj21v65b)
-   - 时间：4小时前
+16. [谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览](https://www.aibase.com/news/33061)
+   - 时间：1分钟前
+   - 来源：AIbase
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+17. [美国国会全票通过 AI 芯片出口管制法案，威胁中美贸易休战](https://aihot.news/items/wn1gputkebhrh6liokj21v65b)
+   - 时间：今天 01:20
    - 来源：AI HOT
    - 评分：10.0/10 · trusted_ai_source_default_keep
-17. [郑钦文投资具身智能赛道 中科第五纪连融两轮](https://www.aibase.com/news/33050)
-   - 时间：5小时前
+18. [郑钦文投资具身智能赛道 中科第五纪连融两轮](https://www.aibase.com/news/33050)
+   - 时间：昨天 23:44
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-18. [不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘](https://www.aibase.com/news/33044)
-   - 时间：昨天 15:53
-   - 来源：AIbase
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-19. [小鹏Robotaxi“小鹏悠游”正式面向广州公众开放，小程序可体验](https://www.aibase.com/news/33035)
-   - 时间：昨天 15:53
-   - 来源：AIbase
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-20. [Waymo 2026 年度回顾：商业服务从 5 座城市扩展到 15 座](https://aihot.news/items/cig8qsem3t0t0rmvip2pz3o7h)
-   - 时间：昨天 15:00
-   - 来源：AI HOT
-   - 评分：10.0/10 · trusted_ai_source_default_keep
+19. [400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习](https://www.infoq.cn/article/ZMC9DQwdQB1DzvHre7oL)
+   - 时间：12-24 00:24
+   - 来源：OPML RSS
+   - 评分：7.8/10 · matched_tracked_ai_keyword
+20. [近九成企业已在用 AI，规模化的为什么仍是少数？｜2026 AI 落地复盘](https://www.infoq.cn/article/0SpjRgmmKuNKhDKIINKG)
+   - 时间：12-24 00:00
+   - 来源：OPML RSS
+   - 评分：7.8/10 · matched_tracked_ai_keyword
 
 ### 实践技巧与观点
 
-21. [AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成](https://www.aibase.com/news/33049)
-   - 时间：5小时前
+21. [从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage](https://www.aibase.com/news/33065)
+   - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-22. [杀回榜首！昆仑万维 Mureka V9.6 再夺 AI 音乐人声第一](https://www.aibase.com/news/33047)
-   - 时间：5小时前
+22. [预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验](https://www.aibase.com/news/33064)
+   - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-23. [AI 破解椭圆曲线加密引发新一场“密码战争”之争](https://aihot.news/items/thhmcaj50fdr2eezqfgmhlj99)
-   - 时间：6小时前
-   - 来源：AI HOT
-   - 评分：10.0/10 · trusted_ai_source_default_keep
-24. [Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元](https://www.aibase.com/news/33046)
-   - 时间：昨天 15:53
+23. [AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税](https://www.aibase.com/news/33060)
+   - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
-25. [AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网](https://www.aibase.com/news/33045)
-   - 时间：昨天 15:53
+24. [谷歌集中清退部分 AI Pro 订阅，黑五 99 美元年付也遭强退](https://www.aibase.com/news/33056)
+   - 时间：1分钟前
+   - 来源：AIbase
+   - 评分：10.0/10 · trusted_ai_source_default_keep
+25. [谷歌在 AI 概览与 AI 模式测试新广告格式及对话式赞助板块](https://www.aibase.com/news/33053)
+   - 时间：1分钟前
    - 来源：AIbase
    - 评分：10.0/10 · trusted_ai_source_default_keep
 
@@ -127,16 +127,16 @@
 
 | 来源 | AI/全量 | 命中率 | 建议 |
 | --- | ---: | ---: | --- |
-| TopHub | 388/2506 | 15.5% | 高信号源，建议保留 |
-| Buzzing | 266/1200 | 22.2% | 高信号源，建议保留 |
-| TechURLs | 145/356 | 40.7% | 高信号源，建议保留 |
-| Zeli | 67/75 | 89.3% | 高信号源，建议保留 |
-| NewsNow | 33/113 | 29.2% | 高信号源，建议保留 |
-| AIbase | 28/28 | 100.0% | 高信号源，建议保留 |
-| AI HOT | 18/18 | 100.0% | 高信号源，建议保留 |
-| OPML RSS | 9/24 | 37.5% | 高信号源，建议保留 |
+| TopHub | 351/2126 | 16.5% | 高信号源，建议保留 |
+| Buzzing | 215/1036 | 20.8% | 高信号源，建议保留 |
+| TechURLs | 133/342 | 38.9% | 高信号源，建议保留 |
+| Zeli | 69/74 | 93.2% | 高信号源，建议保留 |
+| NewsNow | 26/124 | 21.0% | 高信号源，建议保留 |
+| AIbase | 23/23 | 100.0% | 高信号源，建议保留 |
+| OPML RSS | 23/39 | 59.0% | 高信号源，建议保留 |
+| AI HOT | 10/10 | 100.0% | 抓取失败，先修复源 |
 
 ## 维护提示
 
-- 需要优先修复失败源：iris, aihubtoday
+- 需要优先修复失败源：iris, aihubtoday, aihot
 - 低命中、高产出的聚合源建议先降权观察，不要继续盲目加源。
