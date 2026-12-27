@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T22:57:55.599215Z",
+  "generated_at": "2026-12-27T02:24:13.867612Z",
   "window_hours": 24,
   "sites": [
     {
       "site_id": "official_ai",
       "site_name": "Official AI Updates",
       "ok": true,
-      "item_count": 246,
-      "duration_ms": 2173,
+      "item_count": 241,
+      "duration_ms": 3134,
       "error": null
     },
     {
@@ -15,7 +15,7 @@
       "site_name": "AI Breakfast",
       "ok": true,
       "item_count": 9,
-      "duration_ms": 283,
+      "duration_ms": 237,
       "error": null
     },
     {
@@ -23,7 +23,7 @@
       "site_name": "Follow Builders",
       "ok": true,
       "item_count": 19,
-      "duration_ms": 48,
+      "duration_ms": 106,
       "error": null
     },
     {
@@ -31,7 +31,7 @@
       "site_name": "TechURLs",
       "ok": true,
       "item_count": 405,
-      "duration_ms": 350,
+      "duration_ms": 372,
       "error": null
     },
     {
@@ -39,7 +39,7 @@
       "site_name": "Buzzing",
       "ok": true,
       "item_count": 744,
-      "duration_ms": 402,
+      "duration_ms": 490,
       "error": null
     },
     {
@@ -47,7 +47,7 @@
       "site_name": "Info Flow",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 180666,
+      "duration_ms": 182148,
       "error": "HTTPSConnectionPool(host='iris.findtruman.io', port=443): Max retries exceeded with url: /web/info_flow (Caused by ResponseError('too many 502 error responses'))"
     },
     {
@@ -55,23 +55,23 @@
       "site_name": "BestBlogs",
       "ok": true,
       "item_count": 11,
-      "duration_ms": 942,
+      "duration_ms": 856,
       "error": null
     },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
       "ok": true,
-      "item_count": 2927,
-      "duration_ms": 5837,
+      "item_count": 3009,
+      "duration_ms": 1702,
       "error": null
     },
     {
       "site_id": "zeli",
       "site_name": "Zeli",
       "ok": true,
-      "item_count": 57,
-      "duration_ms": 9281,
+      "item_count": 58,
+      "duration_ms": 620,
       "error": null
     },
     {
@@ -79,7 +79,7 @@
       "site_name": "AI HubToday",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 5319,
+      "duration_ms": 5307,
       "error": "HTTPSConnectionPool(host='ai.hubtoday.app', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))"
     },
     {
@@ -87,23 +87,23 @@
       "site_name": "AIbase",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 1456,
+      "duration_ms": 1118,
       "error": null
     },
     {
       "site_id": "aihot",
       "site_name": "AI HOT",
-      "ok": true,
-      "item_count": 50,
-      "duration_ms": 1833,
-      "error": null
+      "ok": false,
+      "item_count": 0,
+      "duration_ms": 44181,
+      "error": "522 Server Error: Connection Timeout with Origin Server for url: https://aihot.news/feed/daily.xml"
     },
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
       "ok": true,
       "item_count": 125,
-      "duration_ms": 1603,
+      "duration_ms": 1271,
       "error": null
     },
     {
@@ -112,7 +112,7 @@
       "ok": true,
       "partial_failures": 1,
       "item_count": 1922,
-      "duration_ms": 4058,
+      "duration_ms": 5572,
       "error": "1 feeds failed",
       "feed_count": 10,
       "effective_feed_count": 10,
@@ -122,15 +122,16 @@
       "replaced_feed_count": 0
     }
   ],
-  "successful_sites": 12,
+  "successful_sites": 11,
   "failed_sites": [
     "iris",
-    "aihubtoday"
+    "aihubtoday",
+    "aihot"
   ],
   "zero_item_sites": [],
-  "fetched_raw_items": 6535,
-  "items_before_topic_filter": 3635,
-  "items_in_24h": 678,
+  "fetched_raw_items": 6563,
+  "items_before_topic_filter": 3639,
+  "items_in_24h": 663,
   "rss_opml": {
     "enabled": true,
     "path": "configured",
@@ -152,7 +153,7 @@
         "effective_feed_url": "https://blog.google/technology/ai/rss/",
         "ok": true,
         "item_count": 20,
-        "duration_ms": 144,
+        "duration_ms": 233,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -167,7 +168,7 @@
         "effective_feed_url": "https://deepmind.google/blog/rss.xml",
         "ok": true,
         "item_count": 100,
-        "duration_ms": 130,
+        "duration_ms": 687,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -182,7 +183,7 @@
         "effective_feed_url": "https://huggingface.co/blog/feed.xml",
         "ok": true,
         "item_count": 100,
-        "duration_ms": 109,
+        "duration_ms": 84,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -197,7 +198,7 @@
         "effective_feed_url": "https://www.infoq.cn/feed",
         "ok": true,
         "item_count": 20,
-        "duration_ms": 1491,
+        "duration_ms": 1614,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -212,7 +213,7 @@
         "effective_feed_url": "https://blogs.microsoft.com/ai/feed/",
         "ok": false,
         "item_count": 0,
-        "duration_ms": 130,
+        "duration_ms": 81,
         "error": "410 Client Error: Gone for url: https://blogs.microsoft.com/ai/feed/",
         "skipped": false,
         "skip_reason": null,
@@ -227,7 +228,7 @@
         "effective_feed_url": "https://developer.nvidia.com/blog/category/generative-ai/feed/",
         "ok": true,
         "item_count": 100,
-        "duration_ms": 713,
+        "duration_ms": 1076,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -242,7 +243,7 @@
         "effective_feed_url": "https://openai.com/news/rss.xml",
         "ok": true,
         "item_count": 1492,
-        "duration_ms": 651,
+        "duration_ms": 921,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -257,7 +258,7 @@
         "effective_feed_url": "https://simonwillison.net/atom/everything/",
         "ok": true,
         "item_count": 30,
-        "duration_ms": 78,
+        "duration_ms": 119,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -272,7 +273,7 @@
         "effective_feed_url": "https://www.wired.com/feed/tag/ai/latest/rss",
         "ok": true,
         "item_count": 10,
-        "duration_ms": 87,
+        "duration_ms": 132,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -287,7 +288,7 @@
         "effective_feed_url": "https://baoyu.io/feed.xml",
         "ok": true,
         "item_count": 50,
-        "duration_ms": 525,
+        "duration_ms": 625,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -316,18 +317,18 @@
     "effective_result_cap": 20,
     "estimated_max_cost_usd_per_run": 0.1,
     "run_utc_hour": 0,
-    "generated_date_utc": "2026-12-26"
+    "generated_date_utc": "2026-12-27"
   },
   "source_quality": [
     {
       "site_id": "tophub",
       "site_name": "TopHub",
       "ok": true,
-      "fetch_item_count": 2927,
-      "raw_24h": 2440,
-      "ai_24h": 391,
-      "ai_hit_rate": 0.16,
-      "duration_ms": 5837,
+      "fetch_item_count": 3009,
+      "raw_24h": 2434,
+      "ai_24h": 375,
+      "ai_hit_rate": 0.154,
+      "duration_ms": 1702,
       "decision": "keep",
       "decision_reason": "高信号源，建议保留",
       "error": null
@@ -337,10 +338,10 @@
       "site_name": "Buzzing",
       "ok": true,
       "fetch_item_count": 744,
-      "raw_24h": 795,
-      "ai_24h": 127,
-      "ai_hit_rate": 0.16,
-      "duration_ms": 402,
+      "raw_24h": 797,
+      "ai_24h": 123,
+      "ai_hit_rate": 0.154,
+      "duration_ms": 490,
       "decision": "keep",
       "decision_reason": "高信号源，建议保留",
       "error": null
@@ -350,10 +351,10 @@
       "site_name": "TechURLs",
       "ok": true,
       "fetch_item_count": 405,
-      "raw_24h": 220,
-      "ai_24h": 76,
+      "raw_24h": 226,
+      "ai_24h": 78,
       "ai_hit_rate": 0.345,
-      "duration_ms": 350,
+      "duration_ms": 372,
       "decision": "keep",
       "decision_reason": "高信号源，建议保留",
       "error": null
@@ -362,11 +363,11 @@
       "site_id": "zeli",
       "site_name": "Zeli",
       "ok": true,
-      "fetch_item_count": 57,
-      "raw_24h": 57,
-      "ai_24h": 54,
-      "ai_hit_rate": 0.947,
-      "duration_ms": 9281,
+      "fetch_item_count": 58,
+      "raw_24h": 59,
+      "ai_24h": 55,
+      "ai_hit_rate": 0.932,
+      "duration_ms": 620,
       "decision": "keep",
       "decision_reason": "高信号源，建议保留",
       "error": null
@@ -376,12 +377,12 @@
       "site_name": "NewsNow",
       "ok": true,
       "fetch_item_count": 125,
-      "raw_24h": 103,
-      "ai_24h": 18,
-      "ai_hit_rate": 0.175,
-      "duration_ms": 1603,
-      "decision": "watch",
-      "decision_reason": "有少量有效信号，继续观察",
+      "raw_24h": 106,
+      "ai_24h": 22,
+      "ai_hit_rate": 0.208,
+      "duration_ms": 1271,
+      "decision": "keep",
+      "decision_reason": "高信号源，建议保留",
       "error": null
     },
     {
@@ -389,39 +390,13 @@
       "site_name": "OPML RSS",
       "ok": true,
       "fetch_item_count": 1922,
-      "raw_24h": 8,
-      "ai_24h": 5,
-      "ai_hit_rate": 0.625,
-      "duration_ms": 4058,
+      "raw_24h": 9,
+      "ai_24h": 6,
+      "ai_hit_rate": 0.667,
+      "duration_ms": 5572,
       "decision": "keep",
       "decision_reason": "高信号源，建议保留",
       "error": "1 feeds failed"
-    },
-    {
-      "site_id": "aihot",
-      "site_name": "AI HOT",
-      "ok": true,
-      "fetch_item_count": 50,
-      "raw_24h": 3,
-      "ai_24h": 3,
-      "ai_hit_rate": 1.0,
-      "duration_ms": 1833,
-      "decision": "keep",
-      "decision_reason": "高信号源，建议保留",
-      "error": null
-    },
-    {
-      "site_id": "followbuilders",
-      "site_name": "Follow Builders",
-      "ok": true,
-      "fetch_item_count": 19,
-      "raw_24h": 7,
-      "ai_24h": 2,
-      "ai_hit_rate": 0.286,
-      "duration_ms": 48,
-      "decision": "keep",
-      "decision_reason": "高信号源，建议保留",
-      "error": null
     },
     {
       "site_id": "bestblogs",
@@ -431,7 +406,7 @@
       "raw_24h": 1,
       "ai_24h": 1,
       "ai_hit_rate": 1.0,
-      "duration_ms": 942,
+      "duration_ms": 856,
       "decision": "keep",
       "decision_reason": "高信号源，建议保留",
       "error": null
@@ -440,11 +415,11 @@
       "site_id": "official_ai",
       "site_name": "Official AI Updates",
       "ok": true,
-      "fetch_item_count": 246,
+      "fetch_item_count": 241,
       "raw_24h": 1,
       "ai_24h": 1,
       "ai_hit_rate": 1.0,
-      "duration_ms": 2173,
+      "duration_ms": 3134,
       "decision": "keep",
       "decision_reason": "高信号源，建议保留",
       "error": null
@@ -457,7 +432,7 @@
       "raw_24h": 0,
       "ai_24h": 0,
       "ai_hit_rate": 0.0,
-      "duration_ms": 283,
+      "duration_ms": 237,
       "decision": "watch",
       "decision_reason": "24小时没有新内容",
       "error": null
@@ -470,10 +445,36 @@
       "raw_24h": 0,
       "ai_24h": 0,
       "ai_hit_rate": 0.0,
-      "duration_ms": 1456,
+      "duration_ms": 1118,
       "decision": "watch",
       "decision_reason": "24小时没有新内容",
       "error": null
+    },
+    {
+      "site_id": "followbuilders",
+      "site_name": "Follow Builders",
+      "ok": true,
+      "fetch_item_count": 19,
+      "raw_24h": 4,
+      "ai_24h": 0,
+      "ai_hit_rate": 0.0,
+      "duration_ms": 106,
+      "decision": "watch",
+      "decision_reason": "暂未贡献AI信号",
+      "error": null
+    },
+    {
+      "site_id": "aihot",
+      "site_name": "AI HOT",
+      "ok": false,
+      "fetch_item_count": 0,
+      "raw_24h": 2,
+      "ai_24h": 2,
+      "ai_hit_rate": 1.0,
+      "duration_ms": 44181,
+      "decision": "fix_fetch",
+      "decision_reason": "抓取失败，先修复源",
+      "error": "522 Server Error: Connection Timeout with Origin Server for url: https://aihot.news/feed/daily.xml"
     },
     {
       "site_id": "aihubtoday",
@@ -483,7 +484,7 @@
       "raw_24h": 0,
       "ai_24h": 0,
       "ai_hit_rate": 0.0,
-      "duration_ms": 5319,
+      "duration_ms": 5307,
       "decision": "fix_fetch",
       "decision_reason": "抓取失败，先修复源",
       "error": "HTTPSConnectionPool(host='ai.hubtoday.app', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))"
@@ -496,7 +497,7 @@
       "raw_24h": 0,
       "ai_24h": 0,
       "ai_hit_rate": 0.0,
-      "duration_ms": 180666,
+      "duration_ms": 182148,
       "decision": "fix_fetch",
       "decision_reason": "抓取失败，先修复源",
       "error": "HTTPSConnectionPool(host='iris.findtruman.io', port=443): Max retries exceeded with url: /web/info_flow (Caused by ResponseError('too many 502 error responses'))"
@@ -504,10 +505,10 @@
   ],
   "source_quality_summary": {
     "source_count": 14,
-    "keep": 9,
+    "keep": 8,
     "watch": 3,
     "downgrade": 0,
-    "fix_fetch": 2,
-    "average_ai_hit_rate": 0.407
+    "fix_fetch": 3,
+    "average_ai_hit_rate": 0.39
   }
 }
